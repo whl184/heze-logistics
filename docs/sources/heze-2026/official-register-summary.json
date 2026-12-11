@@ -1,0 +1,45 @@
+{
+  "checkedAt": "2026-10-31",
+  "sources": [
+    {
+      "key": "terminal",
+      "sourceTitle": "菏泽市末端网点信息表",
+      "sourceDate": "2025-12-17",
+      "recordCount": 2451,
+      "withPhoneCount": 0,
+      "missingPhoneCount": 2451,
+      "districtCounts": {
+        "牡丹区": 995,
+        "巨野县": 198,
+        "定陶区": 182,
+        "鄄城县": 63,
+        "成武县": 61,
+        "郓城县": 237,
+        "东明县": 192,
+        "单县": 105,
+        "曹县": 418
+      },
+      "json": "official-spb-terminal-20251217.json"
+    },
+    {
+      "key": "branches",
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceDate": "2025-12-17",
+      "recordCount": 52,
+      "withPhoneCount": 0,
+      "missingPhoneCount": 52,
+      "districtCounts": {},
+      "json": "official-spb-branches-20251217.json"
+    },
+    {
+      "key": "corporations",
+      "sourceTitle": "菏泽市快递企业法人信息名录",
+      "sourceDate": "2025-12-17",
+      "recordCount": 43,
+      "withPhoneCount": 0,
+      "missingPhoneCount": 43,
+      "districtCounts": {},
+      "json": "official-spb-corporations-20251217.json"
+    }
+  ]
+}

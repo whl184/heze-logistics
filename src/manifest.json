@@ -1,0 +1,21 @@
+{
+  "name": "菏泽乡运通",
+  "appid": "",
+  "description": "寄件、查件与物流运营服务",
+  "versionName": "1.1.0",
+  "versionCode": "110",
+  "transformPx": false,
+  "h5": { "title": "菏泽乡运通", "router": { "mode": "hash" } },
+  "mp-weixin": {
+    "appid": "wxbd6ebf0a82030c5d",
+    "setting": {
+      "urlCheck": true,
+      "es6": true,
+      "minified": true,
+      "postcss": true
+    },
+    "usingComponents": true,
+    "permission": { "scope.userLocation": { "desc": "运输员主动共享车辆位置时使用手机定位" } },
+    "requiredPrivateInfos": ["getLocation"]
+  }
+}

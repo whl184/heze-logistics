@@ -1,0 +1,73 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": { "navigationBarTitleText": "菏泽乡运通", "enableShareAppMessage": true }
+    },
+    {
+      "path": "pages/ship/index",
+      "style": { "navigationBarTitleText": "在线寄件" }
+    },
+    {
+      "path": "pages/orders/index",
+      "style": { "navigationBarTitleText": "我的快件" }
+    },
+    {
+      "path": "pages/shipping-requests/index",
+      "style": { "navigationBarTitleText": "寄件申请" }
+    },
+    {
+      "path": "pages/order-detail/index",
+      "style": { "navigationBarTitleText": "运单详情" }
+    },
+    {
+      "path": "pages/tracking/index",
+      "style": { "navigationBarTitleText": "物流查询", "enableShareAppMessage": true }
+    },
+    {
+      "path": "pages/routes/index",
+      "style": {
+        "navigationBarTitleText": "乡村物流线路与寄件点",
+        "enableShareAppMessage": true
+      }
+    },
+    {
+      "path": "pages/notifications/index",
+      "style": { "navigationBarTitleText": "收件提醒" }
+    },
+    {
+      "path": "pages/vehicle-map/index",
+      "style": { "navigationBarTitleText": "车辆位置" }
+    },
+    {
+      "path": "pages/addresses/index",
+      "style": { "navigationBarTitleText": "地址簿" }
+    },
+    {
+      "path": "pages/profile/index",
+      "style": { "navigationBarTitleText": "个人中心" }
+    },
+    {
+      "path": "pages/support/index",
+      "style": { "navigationBarTitleText": "服务中心" }
+    },
+    {
+      "path": "pages/admin/index",
+      "style": { "navigationBarTitleText": "运营工作台" }
+    },
+    {
+      "path": "pages/station/index",
+      "style": { "navigationBarTitleText": "站点工作台" }
+    },
+    {
+      "path": "pages/courier/index",
+      "style": { "navigationBarTitleText": "运输员工作台" }
+    }
+  ],
+  "globalStyle": {
+    "navigationStyle": "custom",
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "菏泽乡运通",
+    "backgroundColor": "#f6f7f9"
+  }
+}

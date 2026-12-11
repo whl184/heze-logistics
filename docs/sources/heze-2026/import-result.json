@@ -1,0 +1,20 @@
+{
+  "checkedAt": "2026-10-31",
+  "verifiedAt": "2026-10-31T08:35:06.051Z",
+  "apiStatus": 200,
+  "totalStations": 286,
+  "currentOfficialStations": 40,
+  "historicalStations": 241,
+  "demoStations": 5,
+  "allImportedFieldsRetained": true,
+  "officialWithoutPublicationDate": true,
+  "duplicateImportAdditions": 0,
+  "publicPreviewUrl": "https://accordance-satin-pamela-federation.trycloudflare.com",
+  "adminSaveRoundTrip": {
+    "verifiedAt": "2026-10-31T08:37:34.644Z",
+    "stationCount": 286,
+    "equivalentFieldsPreserved": true,
+    "phoneSetsPreserved": true,
+    "unknownPublicationDatesRemainEmpty": true
+  }
+}

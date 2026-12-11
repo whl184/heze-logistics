@@ -1,0 +1,15 @@
+.git
+.local-share
+.local-run
+node_modules
+dist
+data
+.env
+.env.*
+*.log
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+artifacts
+test-results

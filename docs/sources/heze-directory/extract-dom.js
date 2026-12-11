@@ -1,0 +1,1 @@
+({url:location.href,title:document.title,text:document.body.innerText,images:Array.from(document.images).map((img,i)=>({index:i,src:img.src,dataSrc:img.getAttribute('data-src'),width:img.naturalWidth,height:img.naturalHeight,alt:img.alt,outer:img.outerHTML.slice(0,1000)}))})

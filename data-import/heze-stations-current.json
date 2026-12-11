@@ -1,0 +1,1070 @@
+[
+  {
+    "id": "deppon-DP95429",
+    "name": "德邦快递 · 菏泽巨野县西部乡镇营业部",
+    "province": "山东省",
+    "city": "菏泽市",
+    "district": "巨野县",
+    "address": "山东省菏泽市巨野县327国道南50米相国门业",
+    "contactName": "",
+    "phone": "18866608480",
+    "phones": [
+      "18866608480"
+    ],
+    "destinations": [],
+    "sourceUrl": "https://www.deppon.com/network?source=header&menu=NETWORK",
+    "sourceName": "德邦快递官网",
+    "checkedAt": "2026-10-31",
+    "sourceNote": "官网网点编号 DP95429；原联系电话：18866608480；官网服务：发货 快递派送 快递自提 零担派送 零担自提。查询日 2026-10-31，官网未给出资料发布日期，未进行电话核验。外部直营网点仅供电话联系，不代表已接入本系统下单或轨迹。完整响应见 docs/sources/heze-2026/deppon-current.json。",
+    "directoryOnly": true,
+    "hours": "请电话确认",
+    "services": [
+      "发货",
+      "快递派送",
+      "快递自提",
+      "零担派送",
+      "零担自提"
+    ]
+  },
+  {
+    "id": "deppon-DP97789",
+    "name": "德邦快递 · 菏泽巨野县乡镇营业部",
+    "province": "山东省",
+    "city": "菏泽市",
+    "district": "巨野县",
+    "address": "山东省菏泽市巨野县凤凰街道金山路与玉山路交叉口西南180米巨野佳缘棉花交易有限公司",
+    "contactName": "",
+    "phone": "13305303296",
+    "phones": [
+      "13305303296"
+    ],
+    "destinations": [],
+    "sourceUrl": "https://www.deppon.com/network?source=header&menu=NETWORK",
+    "sourceName": "德邦快递官网",
+    "checkedAt": "2026-10-31",
+    "sourceNote": "官网网点编号 DP97789；原联系电话：13305303296；官网服务：发货 快递派送 快递自提 零担派送 零担自提。查询日 2026-10-31，官网未给出资料发布日期，未进行电话核验。外部直营网点仅供电话联系，不代表已接入本系统下单或轨迹。完整响应见 docs/sources/heze-2026/deppon-current.json。",
+    "directoryOnly": true,
+    "hours": "请电话确认",
+    "services": [
+      "发货",
+      "快递派送",
+      "快递自提",
+      "零担派送",
+      "零担自提"
+    ]
+  },
+  {
+    "id": "deppon-DP117327",
+    "name": "德邦快递 · 菏泽巨野县经营分部",
+    "province": "山东省",
+    "city": "菏泽市",
+    "district": "巨野县",
+    "address": "山东省菏泽市巨野县凤凰街道金山路与玉山路交叉口南88米路西(巨野佳缘棉花内12号库)",
+    "contactName": "",
+    "phone": "0530-5344242",
+    "phones": [
+      "0530-5344242"
+    ],
+    "destinations": [],
+    "sourceUrl": "https://www.deppon.com/network?source=header&menu=NETWORK",
+    "sourceName": "德邦快递官网",
+    "checkedAt": "2026-10-31",
+    "sourceNote": "官网网点编号 DP117327；原联系电话：0530-5344242；官网服务：发货 快递派送 快递自提 零担派送 零担自提。查询日 2026-10-31，官网未给出资料发布日期，未进行电话核验。外部直营网点仅供电话联系，不代表已接入本系统下单或轨迹。完整响应见 docs/sources/heze-2026/deppon-current.json。",
+    "directoryOnly": true,
+    "hours": "请电话确认",
+    "services": [
+      "发货",
+      "快递派送",
+      "快递自提",
+      "零担派送",
+      "零担自提"
+    ]
+  },
+  {
+    "id": "deppon-DP27145",
+    "name": "德邦快递 · 菏泽牡丹区沙土镇营业部",
+    "province": "山东省",
+    "city": "菏泽市",
+    "district": "牡丹区",
+    "address": "山东省菏泽市牡丹区327国道今生缘大酒店",
+    "contactName": "",
+    "phone": "15653042488",
+    "phones": [
+      "15653042488"
+    ],
+    "destinations": [],
+    "sourceUrl": "https://www.deppon.com/network?source=header&menu=NETWORK",
+    "sourceName": "德邦快递官网",
+    "checkedAt": "2026-10-31",
+    "sourceNote": "官网网点编号 DP27145；原联系电话：15653042488；官网服务：发货 快递派送 零担派送 零担自提。查询日 2026-10-31，官网未给出资料发布日期，未进行电话核验。外部直营网点仅供电话联系，不代表已接入本系统下单或轨迹。完整响应见 docs/sources/heze-2026/deppon-current.json。",
+    "directoryOnly": true,
+    "hours": "请电话确认",
+    "services": [
+      "发货",
+      "快递派送",
+      "零担派送",
+      "零担自提"
+    ]
+  },
+  {
+    "id": "deppon-DP110322",
+    "name": "德邦快递 · 菏泽牡丹区兰州路经营分部",
+    "province": "山东省",
+    "city": "菏泽市",
+    "district": "牡丹区",
+    "address": "延河路大山物流园内",
+    "contactName": "",
+    "phone": "0530-5344226",
+    "phones": [
+      "0530-5344226"
+    ],
+    "destinations": [],
+    "sourceUrl": "https://www.deppon.com/network?source=header&menu=NETWORK",
+    "sourceName": "德邦快递官网",
+    "checkedAt": "2026-10-31",
+    "sourceNote": "官网网点编号 DP110322；原联系电话：0530-5344226；官网服务：发货 快递派送 快递自提 零担派送 零担自提。查询日 2026-10-31，官网未给出资料发布日期，未进行电话核验。外部直营网点仅供电话联系，不代表已接入本系统下单或轨迹。完整响应见 docs/sources/heze-2026/deppon-current.json。",
+    "directoryOnly": true,
+    "hours": "请电话确认",
+    "services": [
+      "发货",
+      "快递派送",
+      "快递自提",
+      "零担派送",
+      "零担自提"
+    ]
+  },
+  {
+    "id": "deppon-DP16795",
+    "name": "德邦快递 · 菏泽牡丹区花园路经营分部",
+    "province": "山东省",
+    "city": "菏泽市",
+    "district": "牡丹区",
+    "address": "花园路唐庄建材市场花园路德邦快递德邦快递",
+    "contactName": "",
+    "phone": "16626391552",
+    "phones": [
+      "16626391552"
+    ],
+    "destinations": [],
+    "sourceUrl": "https://www.deppon.com/network?source=header&menu=NETWORK",
+    "sourceName": "德邦快递官网",
+    "checkedAt": "2026-10-31",
+    "sourceNote": "官网网点编号 DP16795；原联系电话：16626391552；官网服务：发货 快递派送 快递自提 零担派送 。查询日 2026-10-31，官网未给出资料发布日期，未进行电话核验。外部直营网点仅供电话联系，不代表已接入本系统下单或轨迹。完整响应见 docs/sources/heze-2026/deppon-current.json。",
+    "directoryOnly": true,
+    "hours": "请电话确认",
+    "services": [
+      "发货",
+      "快递派送",
+      "快递自提",
+      "零担派送"
+    ]
+  },
+  {
+    "id": "deppon-DP46177",
+    "name": "德邦快递 · 菏泽市牡丹区黄堽镇营业部",
+    "province": "山东省",
+    "city": "菏泽市",
+    "district": "牡丹区",
+    "address": "山东省菏泽市牡丹区临商路尧舜牡丹产业园往北1000米路东德邦物流(菏泽市牡丹区黄堽镇营业部)()",
+    "contactName": "",
+    "phone": "15163050061",
+    "phones": [
+      "15163050061"
+    ],
+    "destinations": [],
+    "sourceUrl": "https://www.deppon.com/network?source=header&menu=NETWORK",
+    "sourceName": "德邦快递官网",
+    "checkedAt": "2026-10-31",
+    "sourceNote": "官网网点编号 DP46177；原联系电话：15163050061；官网服务：发货 快递派送 快递自提 零担派送 零担自提。查询日 2026-10-31，官网未给出资料发布日期，未进行电话核验。外部直营网点仅供电话联系，不代表已接入本系统下单或轨迹。完整响应见 docs/sources/heze-2026/deppon-current.json。",
+    "directoryOnly": true,
+    "hours": "请电话确认",
+    "services": [
+      "发货",
+      "快递派送",
+      "快递自提",
+      "零担派送",
+      "零担自提"
+    ]
+  },
+  {
+    "id": "deppon-DP46603",
+    "name": "德邦快递 · 菏泽牡丹区都司镇经营分部",
+    "province": "山东省",
+    "city": "菏泽市",
+    "district": "牡丹区",
+    "address": "都司镇欣鑫电子厂院内",
+    "contactName": "",
+    "phone": "0530-5344142",
+    "phones": [
+      "0530-5344142"
+    ],
+    "destinations": [],
+    "sourceUrl": "https://www.deppon.com/network?source=header&menu=NETWORK",
+    "sourceName": "德邦快递官网",
+    "checkedAt": "2026-10-31",
+    "sourceNote": "官网网点编号 DP46603；原联系电话：0530-5344142；官网服务：发货 快递派送 快递自提 零担派送 零担自提。查询日 2026-10-31，官网未给出资料发布日期，未进行电话核验。外部直营网点仅供电话联系，不代表已接入本系统下单或轨迹。完整响应见 docs/sources/heze-2026/deppon-current.json。",
+    "directoryOnly": true,
+    "hours": "请电话确认",
+    "services": [
+      "发货",
+      "快递派送",
+      "快递自提",
+      "零担派送",
+      "零担自提"
+    ]
+  },
+  {
+    "id": "deppon-DP48582",
+    "name": "德邦快递 · 菏泽牡丹区传化公路港经营分部",
+    "province": "山东省",
+    "city": "菏泽市",
+    "district": "牡丹区",
+    "address": "长江东路1-368号菏泽传化公路港",
+    "contactName": "",
+    "phone": "0530-5344136",
+    "phones": [
+      "0530-5344136"
+    ],
+    "destinations": [],
+    "sourceUrl": "https://www.deppon.com/network?source=header&menu=NETWORK",
+    "sourceName": "德邦快递官网",
+    "checkedAt": "2026-10-31",
+    "sourceNote": "官网网点编号 DP48582；原联系电话：0530-5344136；官网服务：发货 快递派送 快递自提 零担派送 零担自提。查询日 2026-10-31，官网未给出资料发布日期，未进行电话核验。外部直营网点仅供电话联系，不代表已接入本系统下单或轨迹。完整响应见 docs/sources/heze-2026/deppon-current.json。",
+    "directoryOnly": true,
+    "hours": "请电话确认",
+    "services": [
+      "发货",
+      "快递派送",
+      "快递自提",
+      "零担派送",
+      "零担自提"
+    ]
+  },
+  {
+    "id": "deppon-DP53959",
+    "name": "德邦快递 · 菏泽牡丹区长城路经营分部",
+    "province": "山东省",
+    "city": "菏泽市",
+    "district": "牡丹区",
+    "address": "长城路天华物流园3666号德邦快递",
+    "contactName": "",
+    "phone": "0530-5344198",
+    "phones": [
+      "0530-5344198"
+    ],
+    "destinations": [],
+    "sourceUrl": "https://www.deppon.com/network?source=header&menu=NETWORK",
+    "sourceName": "德邦快递官网",
+    "checkedAt": "2026-10-31",
+    "sourceNote": "官网网点编号 DP53959；原联系电话：0530-5344198；官网服务：发货 快递派送 快递自提 零担派送 零担自提。查询日 2026-10-31，官网未给出资料发布日期，未进行电话核验。外部直营网点仅供电话联系，不代表已接入本系统下单或轨迹。完整响应见 docs/sources/heze-2026/deppon-current.json。",
+    "directoryOnly": true,
+    "hours": "请电话确认",
+    "services": [
+      "发货",
+      "快递派送",
+      "快递自提",
+      "零担派送",
+      "零担自提"
+    ]
+  },
+  {
+    "id": "deppon-DP10089",
+    "name": "德邦快递 · 菏泽牡丹区广州路经营分部",
+    "province": "山东省",
+    "city": "菏泽市",
+    "district": "牡丹区",
+    "address": "广州路1999号（樱花五金集团一号仓库）",
+    "contactName": "",
+    "phone": "0530-5344131",
+    "phones": [
+      "0530-5344131"
+    ],
+    "destinations": [],
+    "sourceUrl": "https://www.deppon.com/network?source=header&menu=NETWORK",
+    "sourceName": "德邦快递官网",
+    "checkedAt": "2026-10-31",
+    "sourceNote": "官网网点编号 DP10089；原联系电话：0530-5344131；官网服务：发货 快递派送 快递自提 零担派送 零担自提。查询日 2026-10-31，官网未给出资料发布日期，未进行电话核验。外部直营网点仅供电话联系，不代表已接入本系统下单或轨迹。完整响应见 docs/sources/heze-2026/deppon-current.json。",
+    "directoryOnly": true,
+    "hours": "请电话确认",
+    "services": [
+      "发货",
+      "快递派送",
+      "快递自提",
+      "零担派送",
+      "零担自提"
+    ]
+  },
+  {
+    "id": "deppon-DP08995",
+    "name": "德邦快递 · 菏泽牡丹区长江西路经营分部",
+    "province": "山东省",
+    "city": "菏泽市",
+    "district": "牡丹区",
+    "address": "长江西路929号",
+    "contactName": "",
+    "phone": "0530-5344128",
+    "phones": [
+      "0530-5344128"
+    ],
+    "destinations": [],
+    "sourceUrl": "https://www.deppon.com/network?source=header&menu=NETWORK",
+    "sourceName": "德邦快递官网",
+    "checkedAt": "2026-10-31",
+    "sourceNote": "官网网点编号 DP08995；原联系电话：0530-5344128；官网服务：发货 快递派送 快递自提 零担派送 零担自提。查询日 2026-10-31，官网未给出资料发布日期，未进行电话核验。外部直营网点仅供电话联系，不代表已接入本系统下单或轨迹。完整响应见 docs/sources/heze-2026/deppon-current.json。",
+    "directoryOnly": true,
+    "hours": "请电话确认",
+    "services": [
+      "发货",
+      "快递派送",
+      "快递自提",
+      "零担派送",
+      "零担自提"
+    ]
+  },
+  {
+    "id": "deppon-DP100052",
+    "name": "德邦快递 · 菏泽鄄城县泰山街经营分部",
+    "province": "山东省",
+    "city": "菏泽市",
+    "district": "鄄城县",
+    "address": "临商路与泰山街交叉口东500米路北院内德邦快递",
+    "contactName": "",
+    "phone": "0530-5344241",
+    "phones": [
+      "0530-5344241"
+    ],
+    "destinations": [],
+    "sourceUrl": "https://www.deppon.com/network?source=header&menu=NETWORK",
+    "sourceName": "德邦快递官网",
+    "checkedAt": "2026-10-31",
+    "sourceNote": "官网网点编号 DP100052；原联系电话：0530-5344241；官网服务：发货 快递派送 快递自提 零担派送 零担自提。查询日 2026-10-31，官网未给出资料发布日期，未进行电话核验。外部直营网点仅供电话联系，不代表已接入本系统下单或轨迹。完整响应见 docs/sources/heze-2026/deppon-current.json。",
+    "directoryOnly": true,
+    "hours": "请电话确认",
+    "services": [
+      "发货",
+      "快递派送",
+      "快递自提",
+      "零担派送",
+      "零担自提"
+    ]
+  },
+  {
+    "id": "deppon-DP100110",
+    "name": "德邦快递 · 【HZK】菏泽陈集镇大客户营业部",
+    "province": "山东省",
+    "city": "菏泽市",
+    "district": "定陶区",
+    "address": "山东省菏泽市定陶区范阳路99号菏泽玖禄石油设备有限公司",
+    "contactName": "",
+    "phone": "15966773368",
+    "phones": [
+      "15966773368"
+    ],
+    "destinations": [],
+    "sourceUrl": "https://www.deppon.com/network?source=header&menu=NETWORK",
+    "sourceName": "德邦快递官网",
+    "checkedAt": "2026-10-31",
+    "sourceNote": "官网网点编号 DP100110；原联系电话：15966773368；官网服务：发货 。查询日 2026-10-31，官网未给出资料发布日期，未进行电话核验。外部直营网点仅供电话联系，不代表已接入本系统下单或轨迹。完整响应见 docs/sources/heze-2026/deppon-current.json。",
+    "directoryOnly": true,
+    "hours": "请电话确认",
+    "services": [
+      "发货"
+    ]
+  },
+  {
+    "id": "deppon-DP49622",
+    "name": "德邦快递 · 菏泽定陶区张湾镇经营分部",
+    "province": "山东省",
+    "city": "菏泽市",
+    "district": "定陶区",
+    "address": "张湾镇张湾中学北200米路西三信汽修旁边",
+    "contactName": "",
+    "phone": "0530-5344137",
+    "phones": [
+      "0530-5344137",
+      "0530-5344135"
+    ],
+    "destinations": [],
+    "sourceUrl": "https://www.deppon.com/network?source=header&menu=NETWORK",
+    "sourceName": "德邦快递官网",
+    "checkedAt": "2026-10-31",
+    "sourceNote": "官网网点编号 DP49622；原联系电话：0530-5344137/0530-5344135；官网服务：发货 快递派送 快递自提 零担派送 零担自提。查询日 2026-10-31，官网未给出资料发布日期，未进行电话核验。外部直营网点仅供电话联系，不代表已接入本系统下单或轨迹。完整响应见 docs/sources/heze-2026/deppon-current.json。",
+    "directoryOnly": true,
+    "hours": "请电话确认",
+    "services": [
+      "发货",
+      "快递派送",
+      "快递自提",
+      "零担派送",
+      "零担自提"
+    ]
+  },
+  {
+    "id": "deppon-DP13244",
+    "name": "德邦快递 · 菏泽定陶区汽车小镇经营分部",
+    "province": "山东省",
+    "city": "菏泽市",
+    "district": "定陶区",
+    "address": "范阳路与向阳路交叉口东60米路南",
+    "contactName": "",
+    "phone": "0530-5344133",
+    "phones": [
+      "0530-5344133"
+    ],
+    "destinations": [],
+    "sourceUrl": "https://www.deppon.com/network?source=header&menu=NETWORK",
+    "sourceName": "德邦快递官网",
+    "checkedAt": "2026-10-31",
+    "sourceNote": "官网网点编号 DP13244；原联系电话：0530-5344133；官网服务：发货 快递派送 快递自提 零担派送 零担自提。查询日 2026-10-31，官网未给出资料发布日期，未进行电话核验。外部直营网点仅供电话联系，不代表已接入本系统下单或轨迹。完整响应见 docs/sources/heze-2026/deppon-current.json。",
+    "directoryOnly": true,
+    "hours": "请电话确认",
+    "services": [
+      "发货",
+      "快递派送",
+      "快递自提",
+      "零担派送",
+      "零担自提"
+    ]
+  },
+  {
+    "id": "deppon-DP100307",
+    "name": "德邦快递 · 菏泽东明县马头镇营业部",
+    "province": "山东省",
+    "city": "菏泽市",
+    "district": "东明县",
+    "address": "山东省菏泽市东明县东明御尚宾馆东北侧160米马头派出所户政服务室",
+    "contactName": "",
+    "phone": "16621917818",
+    "phones": [
+      "16621917818"
+    ],
+    "destinations": [],
+    "sourceUrl": "https://www.deppon.com/network?source=header&menu=NETWORK",
+    "sourceName": "德邦快递官网",
+    "checkedAt": "2026-10-31",
+    "sourceNote": "官网网点编号 DP100307；原联系电话：16621917818；官网服务：发货 快递派送 快递自提 零担派送 零担自提。查询日 2026-10-31，官网未给出资料发布日期，未进行电话核验。外部直营网点仅供电话联系，不代表已接入本系统下单或轨迹。完整响应见 docs/sources/heze-2026/deppon-current.json。",
+    "directoryOnly": true,
+    "hours": "请电话确认",
+    "services": [
+      "发货",
+      "快递派送",
+      "快递自提",
+      "零担派送",
+      "零担自提"
+    ]
+  },
+  {
+    "id": "deppon-DP117342",
+    "name": "德邦快递 · 菏泽东明县经营分部",
+    "province": "山东省",
+    "city": "菏泽市",
+    "district": "东明县",
+    "address": "东明县渔沃街道凯悦达物流园1号库德邦快递",
+    "contactName": "",
+    "phone": "0530-5344252",
+    "phones": [
+      "0530-5344252"
+    ],
+    "destinations": [],
+    "sourceUrl": "https://www.deppon.com/network?source=header&menu=NETWORK",
+    "sourceName": "德邦快递官网",
+    "checkedAt": "2026-10-31",
+    "sourceNote": "官网网点编号 DP117342；原联系电话：0530-5344252；官网服务：发货 快递派送 快递自提 零担派送 零担自提。查询日 2026-10-31，官网未给出资料发布日期，未进行电话核验。外部直营网点仅供电话联系，不代表已接入本系统下单或轨迹。完整响应见 docs/sources/heze-2026/deppon-current.json。",
+    "directoryOnly": true,
+    "hours": "请电话确认",
+    "services": [
+      "发货",
+      "快递派送",
+      "快递自提",
+      "零担派送",
+      "零担自提"
+    ]
+  },
+  {
+    "id": "deppon-DP25138",
+    "name": "德邦快递 · 菏泽曹县大集镇刘苗营业部",
+    "province": "山东省",
+    "city": "菏泽市",
+    "district": "曹县",
+    "address": "山东省菏泽市曹县大集乡刘庙十字路口往东200米锦锈布业()",
+    "contactName": "",
+    "phone": "16621902045",
+    "phones": [
+      "16621902045"
+    ],
+    "destinations": [],
+    "sourceUrl": "https://www.deppon.com/network?source=header&menu=NETWORK",
+    "sourceName": "德邦快递官网",
+    "checkedAt": "2026-10-31",
+    "sourceNote": "官网网点编号 DP25138；原联系电话：16621902045；官网服务：发货 快递派送 快递自提 零担派送 零担自提。查询日 2026-10-31，官网未给出资料发布日期，未进行电话核验。外部直营网点仅供电话联系，不代表已接入本系统下单或轨迹。完整响应见 docs/sources/heze-2026/deppon-current.json。",
+    "directoryOnly": true,
+    "hours": "请电话确认",
+    "services": [
+      "发货",
+      "快递派送",
+      "快递自提",
+      "零担派送",
+      "零担自提"
+    ]
+  },
+  {
+    "id": "deppon-DP118089",
+    "name": "德邦快递 · 菏泽曹县青岛路经营分部",
+    "province": "山东省",
+    "city": "菏泽市",
+    "district": "曹县",
+    "address": "曹县郑庄街道259省道旁",
+    "contactName": "",
+    "phone": "0530-5344199",
+    "phones": [
+      "0530-5344199"
+    ],
+    "destinations": [],
+    "sourceUrl": "https://www.deppon.com/network?source=header&menu=NETWORK",
+    "sourceName": "德邦快递官网",
+    "checkedAt": "2026-10-31",
+    "sourceNote": "官网网点编号 DP118089；原联系电话：0530-5344199；官网服务：发货 快递派送 快递自提 零担派送 零担自提。查询日 2026-10-31，官网未给出资料发布日期，未进行电话核验。外部直营网点仅供电话联系，不代表已接入本系统下单或轨迹。完整响应见 docs/sources/heze-2026/deppon-current.json。",
+    "directoryOnly": true,
+    "hours": "请电话确认",
+    "services": [
+      "发货",
+      "快递派送",
+      "快递自提",
+      "零担派送",
+      "零担自提"
+    ]
+  },
+  {
+    "id": "deppon-DP46181",
+    "name": "德邦快递 · 菏泽市曹县苏集镇营业部",
+    "province": "山东省",
+    "city": "菏泽市",
+    "district": "曹县",
+    "address": "山东省菏泽市曹县许单路何楼幼儿园西侧何楼幼儿园乐兴艺术培训中心",
+    "contactName": "",
+    "phone": "16621902130",
+    "phones": [
+      "16621902130"
+    ],
+    "destinations": [],
+    "sourceUrl": "https://www.deppon.com/network?source=header&menu=NETWORK",
+    "sourceName": "德邦快递官网",
+    "checkedAt": "2026-10-31",
+    "sourceNote": "官网网点编号 DP46181；原联系电话：16621902130；官网服务：发货 快递派送 零担派送 零担自提。查询日 2026-10-31，官网未给出资料发布日期，未进行电话核验。外部直营网点仅供电话联系，不代表已接入本系统下单或轨迹。完整响应见 docs/sources/heze-2026/deppon-current.json。",
+    "directoryOnly": true,
+    "hours": "请电话确认",
+    "services": [
+      "发货",
+      "快递派送",
+      "零担派送",
+      "零担自提"
+    ]
+  },
+  {
+    "id": "deppon-DP22664",
+    "name": "德邦快递 · 菏泽曹县庄寨镇经营分部",
+    "province": "山东省",
+    "city": "菏泽市",
+    "district": "曹县",
+    "address": "庄寨镇赵寨村转盘",
+    "contactName": "",
+    "phone": "0530-5344129",
+    "phones": [
+      "0530-5344129"
+    ],
+    "destinations": [],
+    "sourceUrl": "https://www.deppon.com/network?source=header&menu=NETWORK",
+    "sourceName": "德邦快递官网",
+    "checkedAt": "2026-10-31",
+    "sourceNote": "官网网点编号 DP22664；原联系电话：0530/5344129；官网服务：发货 快递派送 零担派送 零担自提。查询日 2026-10-31，官网未给出资料发布日期，未进行电话核验。外部直营网点仅供电话联系，不代表已接入本系统下单或轨迹。完整响应见 docs/sources/heze-2026/deppon-current.json。",
+    "directoryOnly": true,
+    "hours": "请电话确认",
+    "services": [
+      "发货",
+      "快递派送",
+      "零担派送",
+      "零担自提"
+    ]
+  },
+  {
+    "id": "deppon-DP49603",
+    "name": "德邦快递 · 菏泽曹县古营集镇经营分部",
+    "province": "山东省",
+    "city": "菏泽市",
+    "district": "曹县",
+    "address": "菏泽五木工艺品有限公司院内向南路西第三间厂房",
+    "contactName": "",
+    "phone": "0530-5344132",
+    "phones": [
+      "0530-5344132"
+    ],
+    "destinations": [],
+    "sourceUrl": "https://www.deppon.com/network?source=header&menu=NETWORK",
+    "sourceName": "德邦快递官网",
+    "checkedAt": "2026-10-31",
+    "sourceNote": "官网网点编号 DP49603；原联系电话：0530-5344132；官网服务：发货 快递派送 快递自提 零担派送 零担自提。查询日 2026-10-31，官网未给出资料发布日期，未进行电话核验。外部直营网点仅供电话联系，不代表已接入本系统下单或轨迹。完整响应见 docs/sources/heze-2026/deppon-current.json。",
+    "directoryOnly": true,
+    "hours": "请电话确认",
+    "services": [
+      "发货",
+      "快递派送",
+      "快递自提",
+      "零担派送",
+      "零担自提"
+    ]
+  },
+  {
+    "id": "deppon-DP55840",
+    "name": "德邦快递 · 菏泽曹县阎店楼镇营业部",
+    "province": "山东省",
+    "city": "菏泽市",
+    "district": "曹县",
+    "address": "山东省菏泽市曹县曹县京东家电(闫店楼店)南100米布鲁斯缝纫机(曹县专营店)()",
+    "contactName": "",
+    "phone": "18354038118",
+    "phones": [
+      "18354038118"
+    ],
+    "destinations": [],
+    "sourceUrl": "https://www.deppon.com/network?source=header&menu=NETWORK",
+    "sourceName": "德邦快递官网",
+    "checkedAt": "2026-10-31",
+    "sourceNote": "官网网点编号 DP55840；原联系电话：18354038118；官网服务：发货 快递派送 零担派送 零担自提。查询日 2026-10-31，官网未给出资料发布日期，未进行电话核验。外部直营网点仅供电话联系，不代表已接入本系统下单或轨迹。完整响应见 docs/sources/heze-2026/deppon-current.json。",
+    "directoryOnly": true,
+    "hours": "请电话确认",
+    "services": [
+      "发货",
+      "快递派送",
+      "零担派送",
+      "零担自提"
+    ]
+  },
+  {
+    "id": "deppon-DP11280",
+    "name": "德邦快递 · 菏泽曹县昆仑山路经营分部",
+    "province": "山东省",
+    "city": "菏泽市",
+    "district": "曹县",
+    "address": "山东路与鸭绿江路交汇处东北角",
+    "contactName": "",
+    "phone": "0530-5344138",
+    "phones": [
+      "0530-5344138"
+    ],
+    "destinations": [],
+    "sourceUrl": "https://www.deppon.com/network?source=header&menu=NETWORK",
+    "sourceName": "德邦快递官网",
+    "checkedAt": "2026-10-31",
+    "sourceNote": "官网网点编号 DP11280；原联系电话：0530-5344138；官网服务：发货 快递派送 快递自提 零担派送 零担自提。查询日 2026-10-31，官网未给出资料发布日期，未进行电话核验。外部直营网点仅供电话联系，不代表已接入本系统下单或轨迹。完整响应见 docs/sources/heze-2026/deppon-current.json。",
+    "directoryOnly": true,
+    "hours": "请电话确认",
+    "services": [
+      "发货",
+      "快递派送",
+      "快递自提",
+      "零担派送",
+      "零担自提"
+    ]
+  },
+  {
+    "id": "deppon-DP59245",
+    "name": "德邦快递 · 菏泽曹县庄青路经营分部",
+    "province": "山东省",
+    "city": "菏泽市",
+    "district": "曹县",
+    "address": "十三村生态园内最西侧",
+    "contactName": "",
+    "phone": "0530-5344225",
+    "phones": [
+      "0530-5344225"
+    ],
+    "destinations": [],
+    "sourceUrl": "https://www.deppon.com/network?source=header&menu=NETWORK",
+    "sourceName": "德邦快递官网",
+    "checkedAt": "2026-10-31",
+    "sourceNote": "官网网点编号 DP59245；原联系电话：05305344225；官网服务：发货 快递派送 快递自提 零担派送 零担自提。查询日 2026-10-31，官网未给出资料发布日期，未进行电话核验。外部直营网点仅供电话联系，不代表已接入本系统下单或轨迹。完整响应见 docs/sources/heze-2026/deppon-current.json。",
+    "directoryOnly": true,
+    "hours": "请电话确认",
+    "services": [
+      "发货",
+      "快递派送",
+      "快递自提",
+      "零担派送",
+      "零担自提"
+    ]
+  },
+  {
+    "id": "deppon-DP13627",
+    "name": "德邦快递 · 菏泽曹县东环路经营分部",
+    "province": "山东省",
+    "city": "菏泽市",
+    "district": "曹县",
+    "address": "青菏街道嘉陵江路与青岛路交叉口往南18米路东",
+    "contactName": "",
+    "phone": "0530-5344139",
+    "phones": [
+      "0530-5344139"
+    ],
+    "destinations": [],
+    "sourceUrl": "https://www.deppon.com/network?source=header&menu=NETWORK",
+    "sourceName": "德邦快递官网",
+    "checkedAt": "2026-10-31",
+    "sourceNote": "官网网点编号 DP13627；原联系电话：0530-5344139；官网服务：发货 快递派送 快递自提 零担派送 零担自提。查询日 2026-10-31，官网未给出资料发布日期，未进行电话核验。外部直营网点仅供电话联系，不代表已接入本系统下单或轨迹。完整响应见 docs/sources/heze-2026/deppon-current.json。",
+    "directoryOnly": true,
+    "hours": "请电话确认",
+    "services": [
+      "发货",
+      "快递派送",
+      "快递自提",
+      "零担派送",
+      "零担自提"
+    ]
+  },
+  {
+    "id": "deppon-DP27164",
+    "name": "德邦快递 · 菏泽单县乡镇营业部",
+    "province": "山东省",
+    "city": "菏泽市",
+    "district": "单县",
+    "address": "山东省菏泽市单县掌上明珠家居生活馆(君子路西)美家乐家居装饰城()",
+    "contactName": "",
+    "phone": "15315651108",
+    "phones": [
+      "15315651108"
+    ],
+    "destinations": [],
+    "sourceUrl": "https://www.deppon.com/network?source=header&menu=NETWORK",
+    "sourceName": "德邦快递官网",
+    "checkedAt": "2026-10-31",
+    "sourceNote": "官网网点编号 DP27164；原联系电话：15315651108；官网服务：发货 快递派送 快递自提 零担派送 零担自提。查询日 2026-10-31，官网未给出资料发布日期，未进行电话核验。外部直营网点仅供电话联系，不代表已接入本系统下单或轨迹。完整响应见 docs/sources/heze-2026/deppon-current.json。",
+    "directoryOnly": true,
+    "hours": "请电话确认",
+    "services": [
+      "发货",
+      "快递派送",
+      "快递自提",
+      "零担派送",
+      "零担自提"
+    ]
+  },
+  {
+    "id": "deppon-DP116680",
+    "name": "德邦快递 · 菏泽单县东部乡镇营业部",
+    "province": "山东省",
+    "city": "菏泽市",
+    "district": "单县",
+    "address": "山东省菏泽市单县技工学校东南50米朝阳轮胎",
+    "contactName": "",
+    "phone": "15315651108",
+    "phones": [
+      "15315651108"
+    ],
+    "destinations": [],
+    "sourceUrl": "https://www.deppon.com/network?source=header&menu=NETWORK",
+    "sourceName": "德邦快递官网",
+    "checkedAt": "2026-10-31",
+    "sourceNote": "官网网点编号 DP116680；原联系电话：15315651108；官网服务：发货 快递派送 快递自提 零担派送 零担自提。查询日 2026-10-31，官网未给出资料发布日期，未进行电话核验。外部直营网点仅供电话联系，不代表已接入本系统下单或轨迹。完整响应见 docs/sources/heze-2026/deppon-current.json。",
+    "directoryOnly": true,
+    "hours": "请电话确认",
+    "services": [
+      "发货",
+      "快递派送",
+      "快递自提",
+      "零担派送",
+      "零担自提"
+    ]
+  },
+  {
+    "id": "deppon-DP116640",
+    "name": "德邦快递 · 菏泽单县南部乡镇营业部",
+    "province": "山东省",
+    "city": "菏泽市",
+    "district": "单县",
+    "address": "山东省菏泽市单县浮杨大街与西外环交叉口东北方向246米单县明德中等专业学校(黄岗校区)黄岗镇博文学校",
+    "contactName": "",
+    "phone": "18254028892",
+    "phones": [
+      "18254028892"
+    ],
+    "destinations": [],
+    "sourceUrl": "https://www.deppon.com/network?source=header&menu=NETWORK",
+    "sourceName": "德邦快递官网",
+    "checkedAt": "2026-10-31",
+    "sourceNote": "官网网点编号 DP116640；原联系电话：18254028892；官网服务：发货 快递派送 快递自提 零担派送 零担自提。查询日 2026-10-31，官网未给出资料发布日期，未进行电话核验。外部直营网点仅供电话联系，不代表已接入本系统下单或轨迹。完整响应见 docs/sources/heze-2026/deppon-current.json。",
+    "directoryOnly": true,
+    "hours": "请电话确认",
+    "services": [
+      "发货",
+      "快递派送",
+      "快递自提",
+      "零担派送",
+      "零担自提"
+    ]
+  },
+  {
+    "id": "deppon-DP30799",
+    "name": "德邦快递 · 菏泽单县东城街道经营分部",
+    "province": "山东省",
+    "city": "菏泽市",
+    "district": "单县",
+    "address": "南环路雅宝超市东临老田板材厂家直销",
+    "contactName": "",
+    "phone": "0530-5344134",
+    "phones": [
+      "0530-5344134"
+    ],
+    "destinations": [],
+    "sourceUrl": "https://www.deppon.com/network?source=header&menu=NETWORK",
+    "sourceName": "德邦快递官网",
+    "checkedAt": "2026-10-31",
+    "sourceNote": "官网网点编号 DP30799；原联系电话：0530-5344134；官网服务：发货 快递派送 零担派送 零担自提。查询日 2026-10-31，官网未给出资料发布日期，未进行电话核验。外部直营网点仅供电话联系，不代表已接入本系统下单或轨迹。完整响应见 docs/sources/heze-2026/deppon-current.json。",
+    "directoryOnly": true,
+    "hours": "请电话确认",
+    "services": [
+      "发货",
+      "快递派送",
+      "零担派送",
+      "零担自提"
+    ]
+  },
+  {
+    "id": "deppon-DP79868",
+    "name": "德邦快递 · 菏泽单县西南乡镇营业部",
+    "province": "山东省",
+    "city": "菏泽市",
+    "district": "单县",
+    "address": "山东省菏泽市单县博文学校(浮杨大街北150米)单县博文学校(【H】菏泽单县黄岗镇营业部网点定位)",
+    "contactName": "",
+    "phone": "18254028892",
+    "phones": [
+      "18254028892"
+    ],
+    "destinations": [],
+    "sourceUrl": "https://www.deppon.com/network?source=header&menu=NETWORK",
+    "sourceName": "德邦快递官网",
+    "checkedAt": "2026-10-31",
+    "sourceNote": "官网网点编号 DP79868；原联系电话：18254028892；官网服务：发货 快递派送 快递自提 零担派送 零担自提。查询日 2026-10-31，官网未给出资料发布日期，未进行电话核验。外部直营网点仅供电话联系，不代表已接入本系统下单或轨迹。完整响应见 docs/sources/heze-2026/deppon-current.json。",
+    "directoryOnly": true,
+    "hours": "请电话确认",
+    "services": [
+      "发货",
+      "快递派送",
+      "快递自提",
+      "零担派送",
+      "零担自提"
+    ]
+  },
+  {
+    "id": "deppon-DP13498",
+    "name": "德邦快递 · 菏泽单县南城街道经营分部",
+    "province": "山东省",
+    "city": "菏泽市",
+    "district": "单县",
+    "address": "南城街道七号码头酒店西邻",
+    "contactName": "",
+    "phone": "0530-5344126",
+    "phones": [
+      "0530-5344126"
+    ],
+    "destinations": [],
+    "sourceUrl": "https://www.deppon.com/network?source=header&menu=NETWORK",
+    "sourceName": "德邦快递官网",
+    "checkedAt": "2026-10-31",
+    "sourceNote": "官网网点编号 DP13498；原联系电话：0530-5344126；官网服务：发货 快递派送 快递自提 零担派送 零担自提。查询日 2026-10-31，官网未给出资料发布日期，未进行电话核验。外部直营网点仅供电话联系，不代表已接入本系统下单或轨迹。完整响应见 docs/sources/heze-2026/deppon-current.json。",
+    "directoryOnly": true,
+    "hours": "请电话确认",
+    "services": [
+      "发货",
+      "快递派送",
+      "快递自提",
+      "零担派送",
+      "零担自提"
+    ]
+  },
+  {
+    "id": "deppon-DP118103",
+    "name": "德邦快递 · 菏泽郓城县武安镇营业部",
+    "province": "山东省",
+    "city": "菏泽市",
+    "district": "郓城县",
+    "address": "山东省菏泽市郓城县武安镇220国道附近华营新村",
+    "contactName": "",
+    "phone": "16621902129",
+    "phones": [
+      "16621902129"
+    ],
+    "destinations": [],
+    "sourceUrl": "https://www.deppon.com/network?source=header&menu=NETWORK",
+    "sourceName": "德邦快递官网",
+    "checkedAt": "2026-10-31",
+    "sourceNote": "官网网点编号 DP118103；原联系电话：16621902129；官网服务：发货 快递派送 快递自提 零担派送 零担自提。查询日 2026-10-31，官网未给出资料发布日期，未进行电话核验。外部直营网点仅供电话联系，不代表已接入本系统下单或轨迹。完整响应见 docs/sources/heze-2026/deppon-current.json。",
+    "directoryOnly": true,
+    "hours": "请电话确认",
+    "services": [
+      "发货",
+      "快递派送",
+      "快递自提",
+      "零担派送",
+      "零担自提"
+    ]
+  },
+  {
+    "id": "deppon-DP34318",
+    "name": "德邦快递 · 菏泽郓城县乡镇营业部",
+    "province": "山东省",
+    "city": "菏泽市",
+    "district": "郓城县",
+    "address": "山东省菏泽市郓城县武安镇华营新村南邻华营新村",
+    "contactName": "",
+    "phone": "14753000003",
+    "phones": [
+      "14753000003"
+    ],
+    "destinations": [],
+    "sourceUrl": "https://www.deppon.com/network?source=header&menu=NETWORK",
+    "sourceName": "德邦快递官网",
+    "checkedAt": "2026-10-31",
+    "sourceNote": "官网网点编号 DP34318；原联系电话：14753000003；官网服务：发货 快递派送 零担派送 零担自提。查询日 2026-10-31，官网未给出资料发布日期，未进行电话核验。外部直营网点仅供电话联系，不代表已接入本系统下单或轨迹。完整响应见 docs/sources/heze-2026/deppon-current.json。",
+    "directoryOnly": true,
+    "hours": "请电话确认",
+    "services": [
+      "发货",
+      "快递派送",
+      "零担派送",
+      "零担自提"
+    ]
+  },
+  {
+    "id": "deppon-DP92017",
+    "name": "德邦快递 · 菏泽郓城县北部乡镇营业部",
+    "province": "山东省",
+    "city": "菏泽市",
+    "district": "郓城县",
+    "address": "山东省菏泽市郓城县唐塔街道北王庄村北一公里郓城县郓洲烟花爆竹销售有限公司",
+    "contactName": "",
+    "phone": "15263740802",
+    "phones": [
+      "15263740802"
+    ],
+    "destinations": [],
+    "sourceUrl": "https://www.deppon.com/network?source=header&menu=NETWORK",
+    "sourceName": "德邦快递官网",
+    "checkedAt": "2026-10-31",
+    "sourceNote": "官网网点编号 DP92017；原联系电话：15263740802；官网服务：发货 快递派送 快递自提 零担派送 零担自提。查询日 2026-10-31，官网未给出资料发布日期，未进行电话核验。外部直营网点仅供电话联系，不代表已接入本系统下单或轨迹。完整响应见 docs/sources/heze-2026/deppon-current.json。",
+    "directoryOnly": true,
+    "hours": "请电话确认",
+    "services": [
+      "发货",
+      "快递派送",
+      "快递自提",
+      "零担派送",
+      "零担自提"
+    ]
+  },
+  {
+    "id": "deppon-DP10991",
+    "name": "德邦快递 · 菏泽郓城县郓州大道经营分部",
+    "province": "山东省",
+    "city": "菏泽市",
+    "district": "郓城县",
+    "address": "山东省菏泽市郓城县S242(山东省郓城县耀森装饰工程有限公司)院内",
+    "contactName": "",
+    "phone": "0530-5344127",
+    "phones": [
+      "0530-5344127"
+    ],
+    "destinations": [],
+    "sourceUrl": "https://www.deppon.com/network?source=header&menu=NETWORK",
+    "sourceName": "德邦快递官网",
+    "checkedAt": "2026-10-31",
+    "sourceNote": "官网网点编号 DP10991；原联系电话：0530-5344127；官网服务：发货 快递派送 快递自提 零担派送 零担自提。查询日 2026-10-31，官网未给出资料发布日期，未进行电话核验。外部直营网点仅供电话联系，不代表已接入本系统下单或轨迹。完整响应见 docs/sources/heze-2026/deppon-current.json。",
+    "directoryOnly": true,
+    "hours": "请电话确认",
+    "services": [
+      "发货",
+      "快递派送",
+      "快递自提",
+      "零担派送",
+      "零担自提"
+    ]
+  },
+  {
+    "id": "deppon-DP34513",
+    "name": "德邦快递 · 菏泽成武县大田集镇营业部",
+    "province": "山东省",
+    "city": "菏泽市",
+    "district": "成武县",
+    "address": "山东省菏泽市成武县346省道南50米中通速递(天天快递)()",
+    "contactName": "",
+    "phone": "13256211818",
+    "phones": [
+      "13256211818"
+    ],
+    "destinations": [],
+    "sourceUrl": "https://www.deppon.com/network?source=header&menu=NETWORK",
+    "sourceName": "德邦快递官网",
+    "checkedAt": "2026-10-31",
+    "sourceNote": "官网网点编号 DP34513；原联系电话：13256211818；官网服务：发货 快递派送 零担派送 零担自提。查询日 2026-10-31，官网未给出资料发布日期，未进行电话核验。外部直营网点仅供电话联系，不代表已接入本系统下单或轨迹。完整响应见 docs/sources/heze-2026/deppon-current.json。",
+    "directoryOnly": true,
+    "hours": "请电话确认",
+    "services": [
+      "发货",
+      "快递派送",
+      "零担派送",
+      "零担自提"
+    ]
+  },
+  {
+    "id": "deppon-DP76387",
+    "name": "德邦快递 · 成武县天宫庙镇康集乡营业部",
+    "province": "山东省",
+    "city": "菏泽市",
+    "district": "成武县",
+    "address": "山东省菏泽市成武县S242康集小区()",
+    "contactName": "",
+    "phone": "13625406128",
+    "phones": [
+      "13625406128"
+    ],
+    "destinations": [],
+    "sourceUrl": "https://www.deppon.com/network?source=header&menu=NETWORK",
+    "sourceName": "德邦快递官网",
+    "checkedAt": "2026-10-31",
+    "sourceNote": "官网网点编号 DP76387；原联系电话：13625406128；官网服务：发货 快递派送 快递自提 零担派送 零担自提。查询日 2026-10-31，官网未给出资料发布日期，未进行电话核验。外部直营网点仅供电话联系，不代表已接入本系统下单或轨迹。完整响应见 docs/sources/heze-2026/deppon-current.json。",
+    "directoryOnly": true,
+    "hours": "请电话确认",
+    "services": [
+      "发货",
+      "快递派送",
+      "快递自提",
+      "零担派送",
+      "零担自提"
+    ]
+  },
+  {
+    "id": "deppon-DP21170",
+    "name": "德邦快递 · 菏泽成武县经营分部",
+    "province": "山东省",
+    "city": "菏泽市",
+    "district": "成武县",
+    "address": "东环路祝楼村村委北188米路西",
+    "contactName": "",
+    "phone": "0530-5344294",
+    "phones": [
+      "0530-5344294"
+    ],
+    "destinations": [],
+    "sourceUrl": "https://www.deppon.com/network?source=header&menu=NETWORK",
+    "sourceName": "德邦快递官网",
+    "checkedAt": "2026-10-31",
+    "sourceNote": "官网网点编号 DP21170；原联系电话：05305344294；官网服务：发货 快递派送 零担派送 零担自提。查询日 2026-10-31，官网未给出资料发布日期，未进行电话核验。外部直营网点仅供电话联系，不代表已接入本系统下单或轨迹。完整响应见 docs/sources/heze-2026/deppon-current.json。",
+    "directoryOnly": true,
+    "hours": "请电话确认",
+    "services": [
+      "发货",
+      "快递派送",
+      "零担派送",
+      "零担自提"
+    ]
+  }
+]

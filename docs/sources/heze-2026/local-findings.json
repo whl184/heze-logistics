@@ -1,0 +1,232 @@
+{
+  "researchedAt": "2026-10-31",
+  "scope": [
+    "亿联停车场",
+    "商品城停车场",
+    "康庄物流中心东区",
+    "康庄物流中心北区",
+    "李庄停车场"
+  ],
+  "conclusion": "本轮公开网络研究未找到足以确认上述五园区站点在2026年发布/更新的地址与电话组合；不是断言相关更新不存在。未改动业务代码或数据库。",
+  "confirmed2026Records": [],
+  "confirmed2026RecordCount": 0,
+  "completedQueryCount": 25,
+  "queries": [
+    {
+      "query": "菏泽 亿联 停车场 物流 2026 电话 搬迁",
+      "archive": "local-search-01.md",
+      "resultCount": 5
+    },
+    {
+      "query": "菏泽 商品城 停车场 物流 2026 联系电话",
+      "archive": "local-search-01.md",
+      "resultCount": 5
+    },
+    {
+      "query": "菏泽 康庄物流中心 2026 搬迁 电话",
+      "archive": "local-search-01.md",
+      "resultCount": 5
+    },
+    {
+      "query": "菏泽 李庄 停车场 物流 2026 电话",
+      "archive": "local-search-01.md",
+      "resultCount": 5
+    },
+    {
+      "query": "菏泽物流通讯录 2026",
+      "archive": "local-search-01.md",
+      "resultCount": 5
+    },
+    {
+      "query": "菏泽 \"康庄物流\"",
+      "archive": "local-search-02.md",
+      "resultCount": 6
+    },
+    {
+      "query": "菏泽 \"亿联\" \"物流\" \"电话\"",
+      "archive": "local-search-02.md",
+      "resultCount": 6
+    },
+    {
+      "query": "菏泽 \"李庄停车场\"",
+      "archive": "local-search-02.md",
+      "resultCount": 6
+    },
+    {
+      "query": "菏泽 \"康庄\" \"物流\"",
+      "archive": "local-search-02.md",
+      "resultCount": 6
+    },
+    {
+      "query": "菏泽 \"物流通讯录\"",
+      "archive": "local-search-02.md",
+      "resultCount": 6
+    },
+    {
+      "query": "菏泽物流 2026 搬迁通知",
+      "archive": "local-search-03.md",
+      "resultCount": 6
+    },
+    {
+      "query": "菏泽 康庄物流 电话 2026 site:mp.weixin.qq.com",
+      "archive": "local-search-03.md",
+      "resultCount": 6
+    },
+    {
+      "query": "菏泽 商品城物流 电话 2026 site:mp.weixin.qq.com",
+      "archive": "local-search-03.md",
+      "resultCount": 6
+    },
+    {
+      "query": "菏泽 亿联物流 2026",
+      "archive": "local-search-03.md",
+      "resultCount": 6
+    },
+    {
+      "query": "菏泽 李庄物流 2026",
+      "archive": "local-search-03.md",
+      "resultCount": 6
+    },
+    {
+      "query": "\"菏泽\" \"物流\" \"搬迁通知\" \"2026\"",
+      "archive": "local-search-04.md",
+      "resultCount": 6
+    },
+    {
+      "query": "\"菏泽\" \"康庄\" \"物流\" \"2026\"",
+      "archive": "local-search-04.md",
+      "resultCount": 6
+    },
+    {
+      "query": "菏泽顺链物流 2026",
+      "archive": "local-search-04.md",
+      "resultCount": 6
+    },
+    {
+      "query": "菏泽亿联新康庄物流 2026",
+      "archive": "local-search-04.md",
+      "resultCount": 6
+    },
+    {
+      "query": "菏泽商品城物流 2026",
+      "archive": "local-search-04.md",
+      "resultCount": 6
+    },
+    {
+      "query": "\"亿联停车场\" \"物流\"",
+      "archive": "local-search-05.md",
+      "resultCount": 5
+    },
+    {
+      "query": "\"康庄物流中心\" \"菏泽\"",
+      "archive": "local-search-05.md",
+      "resultCount": 5
+    },
+    {
+      "query": "\"商品城停车场\" \"菏泽\"",
+      "archive": "local-search-05.md",
+      "resultCount": 5
+    },
+    {
+      "query": "\"李庄\" \"天天物流\" \"菏泽\"",
+      "archive": "local-search-05.md",
+      "resultCount": 5
+    },
+    {
+      "query": "\"菏泽\" \"顺链物流\"",
+      "archive": "local-search-05.md",
+      "resultCount": 5
+    }
+  ],
+  "directlyVerifiedRejectedSources": [
+    {
+      "title": "永辉物流省内直达通讯录",
+      "publisher": "君霖永辉",
+      "sourceUrl": "https://mp.weixin.qq.com/s?src=11&timestamp=1793434464&ver=7059&signature=nN-9bmrNDW3A2BJwyyMeYkgJGyj*qFezJYPhjQ5QZnZCvnf*45-fXVYQ-EKP3w6U0Tp0ryRW0MvkOOgJH0D0gdqX00UKyzvIkOBs5*tORoMj-tqKuw3HnxNU*vGHYZmP&new=1",
+      "sourceDate": "2019-12-12",
+      "sourceDateEvidence": "2019年12月12日 10:12",
+      "evidenceArchive": "local-yonghui-dom.json",
+      "eligibleFor2026Update": false,
+      "reason": "直接浏览器DOM确认原文为2019年发布，没有2026年联系方式更新证据。",
+      "historicalExamples": [
+        {
+          "name": "永辉物流菏泽一部",
+          "phone": "0530-7768333",
+          "address": "牡丹路和胜利路交叉口西行50米路南",
+          "sourceSnippet": "菏泽一部：0530-7768333  6205201  6205202地址：牡丹路和胜利路交叉口西行50米路南"
+        },
+        {
+          "name": "永辉物流菏泽二部",
+          "phone": "17305303599",
+          "address": "菏泽天华电商物流园高台G1",
+          "sourceSnippet": "菏泽二部：17305303599 地址：菏泽天华电商物流园高台G1"
+        }
+      ]
+    }
+  ],
+  "excludedDiscoveryLeads": [
+    {
+      "title": "2026年真实菏泽企业名录、企业介绍",
+      "sourceUrl": "https://qiye.56ye.net/cp/heze.html",
+      "sourceDate": null,
+      "eligibleFor2026Update": false,
+      "reason": "标题/SEO页面声称2026年名录，但缺少五园区具体站点联系电话在2026年更新的一手证据。",
+      "archive": "local-search-01.md"
+    },
+    {
+      "title": "菏泽到临沂物流专线-运满满",
+      "sourceUrl": "https://m.ymm56.com/zhuanxian/371700-371300",
+      "sourceDate": null,
+      "displayedPageUpdate": "2026-09-26 11:22:10",
+      "eligibleFor2026Update": false,
+      "reason": "聚合专线页更新时间，不等同各企业/园区地址电话逐项更新时间；电话遮罩/需登录，不能猜测。",
+      "archive": "local-search-02.md"
+    },
+    {
+      "title": "服装带百业 物流通天下",
+      "sourceDate": null,
+      "eligibleFor2026Update": false,
+      "reason": "搜索摘要提到亿联新康庄线路，Sogou跳转触发反爬验证，未读到原文发布日期及具体联系方式；不可当2026更新。",
+      "archive": "local-search-02.md"
+    },
+    {
+      "title": "菏泽康城物流有限公司",
+      "sourceUrl": "https://www.yellowurl.cn/56872396.html",
+      "sourceDate": "2023-10-24",
+      "eligibleFor2026Update": false,
+      "reason": "第三方企业黄页的更新日期为2023-10-24，电话13****83077已遮罩；不能从电子邮箱推造完整联系电话，也不能视为今年更新。",
+      "archive": "local-search-02.md"
+    },
+    {
+      "title": "山东省菏泽市牡丹区发展物流产业打造商贸集群",
+      "sourceUrl": "http://zgkdxh.org.cn/content/details_10_9916.html",
+      "sourceDate": null,
+      "eligibleFor2026Update": false,
+      "reason": "搜索结果含2026-7-22星期三等页面日期，但未完成原文日期核验，不能确认文章在2026年发布；也未获得目标园区站点电话。",
+      "archive": "local-search-04.md"
+    },
+    {
+      "title": "菏泽市消防救援支队2026年6月份“双随机、一公开”监督检查任务公示",
+      "sourceUrl": "http://www.heze.gov.cn/upload-service/0530/2c908088819842f701819a28550f0023/WY2062074259685117952.pdf",
+      "sourceDate": null,
+      "eligibleFor2026Update": false,
+      "reason": "只取得搜索结果摘要，摘要为检查任务及单位地址等信息；未核查PDF全文和物流客服号码，不能用于补齐目录。",
+      "archive": "local-search-04.md"
+    },
+    {
+      "title": "菏泽停车场收费标准2026-一览表",
+      "sourceUrl": "https://www.icauto.com.cn/tcw/371700",
+      "sourceDate": null,
+      "eligibleFor2026Update": false,
+      "reason": "泛停车场目录，标题有2026但没有目标物流站点今年更新的电话与地址证据。",
+      "archive": "local-search-05.md"
+    }
+  ],
+  "limitations": [
+    "通用网络索引与微信定向检索可能遗漏未被收录的本地公众号、视频或线下公告。",
+    "部分Sogou跳转和百度搜索触发验证；没有绕过验证。",
+    "Bing浏览器页面读取超时。",
+    "第六批检索因匿名搜索要求注册而未执行；自动返回凭据已丢弃，未使用或写入配置。",
+    "未电话联系运营方，也未向任何外部人员发送消息。"
+  ]
+}

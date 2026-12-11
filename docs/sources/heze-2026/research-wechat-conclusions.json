@@ -1,0 +1,97 @@
+{
+  "researchedAt": "2026-10-31",
+  "sourceDatePolicy": "Only body publication dates or explicit data as-of dates qualify; search titles and footer current dates do not qualify.",
+  "originalAccount": {
+    "name": "菏泽物流通",
+    "biz": "Mzg3NTYyNDYzMA==",
+    "sources": [
+      {
+        "title": "分享图片",
+        "publicationDate": "2024-05-10",
+        "url": "https://mp.weixin.qq.com/s/TfRRFSUQVeuVIyqB--hPtw"
+      },
+      {
+        "title": "菏泽物流通讯录城配版",
+        "publicationDate": "2024-04-17",
+        "url": "https://mp.weixin.qq.com/s/WogJ-3HNkJ9Ku3oeFUxb7w"
+      }
+    ],
+    "latest2026DirectoryFound": false,
+    "limitation": "The public profile/history page requires the WeChat client. Search did not locate a 2026 edition; this is not proof that no edition exists."
+  },
+  "verifiedArticleCandidates": [
+    {
+      "id": "wechat-shicheng-heze-20261029",
+      "name": "事成物流菏泽业务中心",
+      "sourceTitle": "2026年事成物流全国业务中心通讯录",
+      "publisher": "事成物流托运平台",
+      "byline": "事成物流",
+      "sourceUrl": "https://mp.weixin.qq.com/s?src=11&timestamp=1793434686&ver=7059&signature=aklYP7DRAYPiLmzfdfVwItC*5pdNL5gHigc2fhtQxq9DphHsKVjSbNnYvYvMeLEGlnRnZ27GWnBw4EXDzrFCL85UgnOIJ0iCHKg0WSCJFy9WCiFAnK0UjV7d8FIjvyYZ&new=1",
+      "publicationDate": "2026-10-29",
+      "publicationTime": "15:31",
+      "publicationTimezone": "Asia/Shanghai",
+      "sourceUnixTimestamp": "1793259093",
+      "wechatBiz": "MzkwNzAyOTUwOA==",
+      "wechatMid": "2247488472",
+      "wechatIdx": "2",
+      "contactName": "田志伟经理",
+      "phone": "18769001986",
+      "address": "上海路与泰山路交叉口",
+      "addressPrecision": "intersection only; no building or exact door number",
+      "district": null,
+      "township": null,
+      "businessType": "轿车托运",
+      "destinations": [],
+      "scheduledDepartures": [],
+      "routeStops": [],
+      "coordinates": null,
+      "sourceQuote": "37 菏泽 田志伟经理 18769001986\n上海路与泰山路交叉口",
+      "businessQuote": "承接全国各地二手车、散车、私家车、商品车、整板轿车托运往返业务。",
+      "verification": "Article body and date read in real Chrome. Phone was not called. Physical site and current operation not independently verified.",
+      "conflictCheck": "No same name or phone found in data-import/records.json or import-ready-records.json. Do not replace unrelated historical station records.",
+      "importRecommendation": "Candidate business directory entry with source date and verification notice only; do not infer rural logistics stops, timetable, vehicle or universal direct destinations.",
+      "sourceFiles": [
+        "research-shicheng-20261029-text.txt",
+        "research-shicheng-20261029-metadata.json",
+        "research-shicheng-20261029-header.png",
+        "research-shicheng-20261029-heze.png"
+      ],
+      "sourceUrlLimitation": "Sogou-signed WeChat search URL may expire; use archived text, publisher, exact title, biz/mid/idx to re-find."
+    }
+  ],
+  "unverifiedLeads": [
+    {
+      "evidence": "Search snippet only. Opening original article led to a CAPTCHA. Publication date and exact wording not body-verified.",
+      "phone": "13205308777",
+      "name": "天弘物流菏泽",
+      "doNotImport": true,
+      "sourceTitle": "天弘物流全国通讯录及地址",
+      "sourceUrl": "https://weixin.sogou.com/link?url=dn9a_-gY295K0Rci_xozVXfdMkSQTLW6cwJThYulHEtVjXrGTiVgS8pb2y7NgOGrpC4qjIA-uVyNcLIFxdKbBVqXa8Fplpd9naYs5klMqRkcMVVEpMZxc400anUml1y4S9lyqSHU-MLZa30OpHvLz7SkDd7h0JL69-VgjaOrwR3ESouDObxzgSX_BEGxRH6tqkbSzMfrkY-oW5X2KYHQnDJj6WrW2UUJ3nExTCjeCAEvxUqr8tXEel7VXnGURDfD4e_Bjq1Y8bzuL0unUdKkuw..&type=2&query=%E8%8F%8F%E6%B3%BD %E7%89%A9%E6%B5%81%E9%80%9A%E8%AE%AF%E5%BD%95&token=CEE8D18041FDD84463623D80EAA15CF3648B94106AE5A3A1",
+      "contactName": "晁祥国",
+      "publicationDate": null,
+      "address": "山东省菏泽市牡丹区岳城街道上海路鲁之翼物流园内"
+    },
+    {
+      "evidence": "Search snippet only; original body/date not verified.",
+      "phone": "13061578888",
+      "name": "金诚物流菏泽",
+      "doNotImport": true,
+      "sourceTitle": "金诚物流业务中心通讯录及地址",
+      "sourceUrl": "https://weixin.sogou.com/link?url=dn9a_-gY295K0Rci_xozVXfdMkSQTLW6cwJThYulHEtVjXrGTiVgS8pb2y7NgOGrpC4qjIA-uVyNcLIFxdKbBVqXa8Fplpd9Ufu6p8-DO-iyqDGpUAdJaQBPicUAN29ehsR0ZFzLLMABySHGv3VPNUD0_TBhZnMrNRCSdM6J8dK72PcPpV1zQlHhxryR8mlpy09ZdwIl1Rf0oYptBd6CQneSWZLUIfHXovdWyJmWfM1s2dHrVt8GOpyvnOtQli7LrJu3F3m6m6J5Nu7CnoSqqg..&type=2&query=%E8%8F%8F%E6%B3%BD %E7%89%A9%E6%B5%81%E9%80%9A%E8%AE%AF%E5%BD%95&token=CEE8D18041FDD84463623D80EAA15CF3648B94106AE5A3A1",
+      "contactName": "王伟娟",
+      "publicationDate": null,
+      "address": "山东省菏泽市牡丹区上海路鲁之翼物流园内"
+    }
+  ],
+  "exclusions": [
+    "Generic 2026 freight advertisements, tender indexes and unrelated moving services were not adopted.",
+    "A HanDe axle service point was not treated as a freight station.",
+    "A 2026 clock/footer on old news does not update the article date.",
+    "No first-party 2026 park-relocation notice was body-verified in this research pass."
+  ],
+  "searchLimitations": [
+    "AnySearch anonymous quota exhausted. Auto-registration credentials were not used and were redacted from the archive.",
+    "Original account profile/history requires the WeChat client.",
+    "Sogou redirects and one WeChat original article encountered verification controls; no controls were bypassed."
+  ]
+}

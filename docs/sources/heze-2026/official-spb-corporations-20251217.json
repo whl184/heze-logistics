@@ -1,0 +1,799 @@
+{
+  "sourceTitle": "菏泽市快递企业法人信息名录",
+  "publisher": "菏泽市邮政管理局（山东省邮政管理局网站）",
+  "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/2797f52092ea4301905ffc26d9acde00.shtml",
+  "sourceDate": "2025-12-17",
+  "checkedAt": "2026-10-31",
+  "sourceFile": "official-spb-corporations-20251217.xls",
+  "sha256": "7fb7a8bf1b22f83f94bfb9de19d9130db0a9f0c86d2958cda090ede91fd6cd30",
+  "sourceHeaders": [
+    "序号",
+    "企业名称",
+    "注册地址",
+    "企业品牌",
+    "所在城市"
+  ],
+  "recordCount": 43,
+  "notes": [
+    "发布日期是2025-12-17；2026-10-31是本次检索/下载日期。",
+    "原表没有联系电话列，未添加总部热线或第三方历史电话。",
+    "属于备案/登记资料，不证明2026年持续营业、现场收寄或运输线路。",
+    "全部记录因缺电话单列，供后续与官方实时网点资料核对；未写入业务库。"
+  ],
+  "records": [
+    {
+      "sourceSerial": "1",
+      "name": "曹县捷通速递服务有限公司",
+      "address": "山东省菏泽市曹县磐石街道迎宾大道与京九铁路交汇处东南角（菏泽广源陆港物流公司院内）",
+      "brand": "圆通速递 EXPRESS YT",
+      "city": "菏泽市",
+      "sourceSheetRow": 3,
+      "sourceTitle": "菏泽市快递企业法人信息名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/2797f52092ea4301905ffc26d9acde00.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "2",
+      "name": "巨野县鑫申通快递服务有限公司",
+      "address": "山东省菏泽市巨野县凤凰街道麒麟大道与蚩尤路交汇处东50米路北",
+      "brand": "申通快递 STO EXPRESS",
+      "city": "菏泽市",
+      "sourceSheetRow": 4,
+      "sourceTitle": "菏泽市快递企业法人信息名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/2797f52092ea4301905ffc26d9acde00.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "3",
+      "name": "菏泽新韵达快递有限公司",
+      "address": "山东省菏泽市牡丹区广州路中段华飞齿轮箱桥有限公司厂区内",
+      "brand": "韵达",
+      "city": "菏泽市",
+      "sourceSheetRow": 5,
+      "sourceTitle": "菏泽市快递企业法人信息名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/2797f52092ea4301905ffc26d9acde00.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "4",
+      "name": "郓城县申通快递服务有限公司",
+      "address": "山东省菏泽市郓城县经济开发区于屯村村西200米路西",
+      "brand": "申通快递 STO EXPRESS",
+      "city": "菏泽市",
+      "sourceSheetRow": 6,
+      "sourceTitle": "菏泽市快递企业法人信息名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/2797f52092ea4301905ffc26d9acde00.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "5",
+      "name": "菏泽通达国内快递有限公司",
+      "address": "山东省菏泽市牡丹区皇镇街道办事处淮河东路济铁物流园东500米路南",
+      "brand": "申通快递 STO EXPRESS",
+      "city": "菏泽市",
+      "sourceSheetRow": 7,
+      "sourceTitle": "菏泽市快递企业法人信息名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/2797f52092ea4301905ffc26d9acde00.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "6",
+      "name": "郓城昌通速递有限公司",
+      "address": "山东省菏泽市郓城县郓州街道凤凰城小区B区11-1-110号商铺",
+      "brand": "圆通速递 EXPRESS YT",
+      "city": "菏泽市",
+      "sourceSheetRow": 8,
+      "sourceTitle": "菏泽市快递企业法人信息名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/2797f52092ea4301905ffc26d9acde00.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "7",
+      "name": "巨野鲁佳配货有限公司",
+      "address": "山东省菏泽市巨野县凤凰街道金山路与玉山路交汇处南180米路西",
+      "brand": "极兔",
+      "city": "菏泽市",
+      "sourceSheetRow": 9,
+      "sourceTitle": "菏泽市快递企业法人信息名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/2797f52092ea4301905ffc26d9acde00.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "8",
+      "name": "成武县速通速递物流有限公司",
+      "address": "山东省菏泽市成武县永昌街道518国道张吕庄村对面中正加油站东500米路南2号车间",
+      "brand": "圆通速递 EXPRESS YT",
+      "city": "菏泽市",
+      "sourceSheetRow": 10,
+      "sourceTitle": "菏泽市快递企业法人信息名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/2797f52092ea4301905ffc26d9acde00.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "9",
+      "name": "鄄城县铭洋快递有限公司",
+      "address": "山东省菏泽市鄄城县南环路东段北侧& #40;西侯楼& #41;",
+      "brand": "韵达",
+      "city": "菏泽市",
+      "sourceSheetRow": 11,
+      "sourceTitle": "菏泽市快递企业法人信息名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/2797f52092ea4301905ffc26d9acde00.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "10",
+      "name": "东明广通速递有限公司",
+      "address": "山东省菏泽市东明县陆圈镇王官屯行政村西东丰路南侧一百米",
+      "brand": "圆通速递 EXPRESS YT",
+      "city": "菏泽市",
+      "sourceSheetRow": 12,
+      "sourceTitle": "菏泽市快递企业法人信息名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/2797f52092ea4301905ffc26d9acde00.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "11",
+      "name": "单县捷通速递有限公司",
+      "address": "山东省菏泽市单县园艺街道滨河路北头路东",
+      "brand": "圆通速递 EXPRESS YT",
+      "city": "菏泽市",
+      "sourceSheetRow": 13,
+      "sourceTitle": "菏泽市快递企业法人信息名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/2797f52092ea4301905ffc26d9acde00.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "12",
+      "name": "曹县四通申通快递有限公司",
+      "address": "山东省菏泽市曹县磐石街道牛王庙行政村E裳小镇电商物流园5号仓",
+      "brand": "申通快递 STO EXPRESS",
+      "city": "菏泽市",
+      "sourceSheetRow": 14,
+      "sourceTitle": "菏泽市快递企业法人信息名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/2797f52092ea4301905ffc26d9acde00.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "13",
+      "name": "菏泽市远通速递有限公司",
+      "address": "山东省菏泽市牡丹区G3511菏宝高速菏泽西收费站匝道内",
+      "brand": "圆通速递 EXPRESS YT",
+      "city": "菏泽市",
+      "sourceSheetRow": 15,
+      "sourceTitle": "菏泽市快递企业法人信息名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/2797f52092ea4301905ffc26d9acde00.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "14",
+      "name": "菏泽市定陶区快通快递服务有限公司",
+      "address": "山东省菏泽市定陶区范阳路北段云众创东500米路南",
+      "brand": "圆通速递 EXPRESS YT",
+      "city": "菏泽市",
+      "sourceSheetRow": 16,
+      "sourceTitle": "菏泽市快递企业法人信息名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/2797f52092ea4301905ffc26d9acde00.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "15",
+      "name": "鄄城鑫通快递有限公司",
+      "address": "山东省菏泽市鄄城县陈王街道办事处雷泽大道与黄河大街交叉口北366米路西",
+      "brand": "圆通速递 EXPRESS YT",
+      "city": "菏泽市",
+      "sourceSheetRow": 17,
+      "sourceTitle": "菏泽市快递企业法人信息名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/2797f52092ea4301905ffc26d9acde00.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "16",
+      "name": "曹县韵达货运代理有限公司",
+      "address": "山东省菏泽市曹县磐石街道E裳小镇电商物流园2号",
+      "brand": "韵达",
+      "city": "菏泽市",
+      "sourceSheetRow": 18,
+      "sourceTitle": "菏泽市快递企业法人信息名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/2797f52092ea4301905ffc26d9acde00.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "17",
+      "name": "鄄城县申通快递服务有限公司",
+      "address": "山东省菏泽市鄄城县陈王街道办事处雷泽大道与黄河大街交叉口北400米路西",
+      "brand": "申通快递 STO EXPRESS",
+      "city": "菏泽市",
+      "sourceSheetRow": 19,
+      "sourceTitle": "菏泽市快递企业法人信息名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/2797f52092ea4301905ffc26d9acde00.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "18",
+      "name": "单县中捷快递有限公司",
+      "address": "山东省菏泽市单县单县正大花园5栋5-6号",
+      "brand": "中通",
+      "city": "菏泽市",
+      "sourceSheetRow": 20,
+      "sourceTitle": "菏泽市快递企业法人信息名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/2797f52092ea4301905ffc26d9acde00.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "19",
+      "name": "单县韵达快运有限公司",
+      "address": "山东省菏泽市单县园艺街道平原路西万隆路南产城融合产业园B7#",
+      "brand": "韵达",
+      "city": "菏泽市",
+      "sourceSheetRow": 21,
+      "sourceTitle": "菏泽市快递企业法人信息名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/2797f52092ea4301905ffc26d9acde00.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "20",
+      "name": "单县申通快递有限公司",
+      "address": "山东省菏泽市单县胜利路中段堤里",
+      "brand": "申通快递 STO EXPRESS",
+      "city": "菏泽市",
+      "sourceSheetRow": 22,
+      "sourceTitle": "菏泽市快递企业法人信息名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/2797f52092ea4301905ffc26d9acde00.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "21",
+      "name": "鄄城安通商贸有限公司",
+      "address": "山东省菏泽市鄄城县黄河路南工业路西鲁西南商贸城8区20号",
+      "brand": "中通",
+      "city": "菏泽市",
+      "sourceSheetRow": 23,
+      "sourceTitle": "菏泽市快递企业法人信息名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/2797f52092ea4301905ffc26d9acde00.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "22",
+      "name": "成武县申通快递有限公司",
+      "address": "山东省菏泽市成武县永昌街道518国道张吕庄村对面中正加油站东500米路南3号车间",
+      "brand": "申通快递 STO EXPRESS",
+      "city": "菏泽市",
+      "sourceSheetRow": 24,
+      "sourceTitle": "菏泽市快递企业法人信息名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/2797f52092ea4301905ffc26d9acde00.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "23",
+      "name": "巨野全通快递有限公司",
+      "address": "山东省菏泽市巨野县凤凰街道办事处金山路佳缘农产品贸易有限公司院内5号仓库",
+      "brand": "中通速递",
+      "city": "菏泽市",
+      "sourceSheetRow": 25,
+      "sourceTitle": "菏泽市快递企业法人信息名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/2797f52092ea4301905ffc26d9acde00.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "24",
+      "name": "成武成通速递服务有限公司",
+      "address": "山东省菏泽市成武县永昌街道518国道张吕庄村对过中正加油站东500米路南1号车间",
+      "brand": "中通",
+      "city": "菏泽市",
+      "sourceSheetRow": 26,
+      "sourceTitle": "菏泽市快递企业法人信息名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/2797f52092ea4301905ffc26d9acde00.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "25",
+      "name": "菏泽市明函快递有限公司",
+      "address": "山东省菏泽市开发区长江东路2888号中铂物流园内2号库",
+      "brand": "中通",
+      "city": "菏泽市",
+      "sourceSheetRow": 27,
+      "sourceTitle": "菏泽市快递企业法人信息名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/2797f52092ea4301905ffc26d9acde00.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "26",
+      "name": "成武县韵达快运有限公司",
+      "address": "山东省菏泽市成武县成武县先农坛街西段路北",
+      "brand": "韵达",
+      "city": "菏泽市",
+      "sourceSheetRow": 28,
+      "sourceTitle": "菏泽市快递企业法人信息名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/2797f52092ea4301905ffc26d9acde00.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "27",
+      "name": "郓城县永利中通速递有限公司",
+      "address": "山东省菏泽市郓城县郓城县西门街南段",
+      "brand": "中通",
+      "city": "菏泽市",
+      "sourceSheetRow": 29,
+      "sourceTitle": "菏泽市快递企业法人信息名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/2797f52092ea4301905ffc26d9acde00.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "28",
+      "name": "菏泽市定陶区韵快达快递服务有限公司",
+      "address": "山东省菏泽市定陶区定陶区天中街道青年路与济阴路交叉口东30米路南",
+      "brand": "韵达",
+      "city": "菏泽市",
+      "sourceSheetRow": 30,
+      "sourceTitle": "菏泽市快递企业法人信息名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/2797f52092ea4301905ffc26d9acde00.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "29",
+      "name": "曹县顺通快递有限公司",
+      "address": "山东省菏泽市曹县磐石街道E裳小镇电商物流园2号",
+      "brand": "中通",
+      "city": "菏泽市",
+      "sourceSheetRow": 31,
+      "sourceTitle": "菏泽市快递企业法人信息名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/2797f52092ea4301905ffc26d9acde00.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "30",
+      "name": "巨野县韵达快递咨询服务有限公司",
+      "address": "山东省菏泽市巨野县麒麟大道西段路南昊泽汽车城院内A3号楼商铺",
+      "brand": "韵达",
+      "city": "菏泽市",
+      "sourceSheetRow": 32,
+      "sourceTitle": "菏泽市快递企业法人信息名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/2797f52092ea4301905ffc26d9acde00.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "31",
+      "name": "郓城县韵达快递有限公司",
+      "address": "山东省菏泽市郓城县经济开发区水浒东路西段路南300米",
+      "brand": "韵达",
+      "city": "菏泽市",
+      "sourceSheetRow": 33,
+      "sourceTitle": "菏泽市快递企业法人信息名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/2797f52092ea4301905ffc26d9acde00.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "32",
+      "name": "东明速达物流有限公司",
+      "address": "山东省菏泽市东明县陆圈镇王官屯村往西100米路南",
+      "brand": "中通",
+      "city": "菏泽市",
+      "sourceSheetRow": 34,
+      "sourceTitle": "菏泽市快递企业法人信息名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/2797f52092ea4301905ffc26d9acde00.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "33",
+      "name": "菏泽凯迅供应链有限公司",
+      "address": "山东省菏泽市牡丹区上海路鲁之翼物流园1号仓库",
+      "brand": "极兔",
+      "city": "菏泽市",
+      "sourceSheetRow": 35,
+      "sourceTitle": "菏泽市快递企业法人信息名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/2797f52092ea4301905ffc26d9acde00.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "34",
+      "name": "菏泽市定陶区全通供应链有限公司",
+      "address": "山东省菏泽市定陶区滨河街道春晖路北（华翔机械制造有限公司院内2号）",
+      "brand": "申通快递 STO EXPRESS",
+      "city": "菏泽市",
+      "sourceSheetRow": 36,
+      "sourceTitle": "菏泽市快递企业法人信息名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/2797f52092ea4301905ffc26d9acde00.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "35",
+      "name": "单县探博物流供应链有限责任公司",
+      "address": "山东省菏泽市单县南城街道七里庄工业园",
+      "brand": "极兔",
+      "city": "菏泽市",
+      "sourceSheetRow": 37,
+      "sourceTitle": "菏泽市快递企业法人信息名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/2797f52092ea4301905ffc26d9acde00.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "36",
+      "name": "山东省长洪电子商务有限公司",
+      "address": "山东省菏泽市鄄城县陈王街道办事处雷泽大道与黄河大街交叉口北290米路西",
+      "brand": "极兔",
+      "city": "菏泽市",
+      "sourceSheetRow": 38,
+      "sourceTitle": "菏泽市快递企业法人信息名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/2797f52092ea4301905ffc26d9acde00.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "37",
+      "name": "郓城德顺运输有限公司",
+      "address": "山东省菏泽市郓城县经济开发区创业路与工业三路交汇口南100米路西",
+      "brand": "极兔",
+      "city": "菏泽市",
+      "sourceSheetRow": 39,
+      "sourceTitle": "菏泽市快递企业法人信息名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/2797f52092ea4301905ffc26d9acde00.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "38",
+      "name": "东明申通快递有限公司",
+      "address": "山东省菏泽市东明县陆圈镇王官屯村西路南博宏包装院内",
+      "brand": "申通快递 STO EXPRESS",
+      "city": "菏泽市",
+      "sourceSheetRow": 40,
+      "sourceTitle": "菏泽市快递企业法人信息名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/2797f52092ea4301905ffc26d9acde00.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "39",
+      "name": "东明高益仓储物流有限公司",
+      "address": "山东省菏泽市东明县城关街道办事处黄河路高架桥南邻凯越达物流园",
+      "brand": "极兔",
+      "city": "菏泽市",
+      "sourceSheetRow": 41,
+      "sourceTitle": "菏泽市快递企业法人信息名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/2797f52092ea4301905ffc26d9acde00.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "40",
+      "name": "菏泽吉石网络科技有限公司",
+      "address": "山东省菏泽市成武县永昌街道办事处永昌路与G518国道交叉口东988米路南",
+      "brand": "极兔",
+      "city": "菏泽市",
+      "sourceSheetRow": 42,
+      "sourceTitle": "菏泽市快递企业法人信息名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/2797f52092ea4301905ffc26d9acde00.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "41",
+      "name": "东明振冲物流有限公司",
+      "address": "山东省菏泽市东明县陆圈镇王官屯村村西50米博宏纸箱厂院内",
+      "brand": "韵达",
+      "city": "菏泽市",
+      "sourceSheetRow": 43,
+      "sourceTitle": "菏泽市快递企业法人信息名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/2797f52092ea4301905ffc26d9acde00.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "42",
+      "name": "曹县凯迅物流有限公司",
+      "address": "山东省菏泽市曹县磐石街道E裳小镇电商物流园2号",
+      "brand": "极兔",
+      "city": "菏泽市",
+      "sourceSheetRow": 44,
+      "sourceTitle": "菏泽市快递企业法人信息名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/2797f52092ea4301905ffc26d9acde00.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "43",
+      "name": "菏泽圆翔物流有限公司",
+      "address": "山东省菏泽市郓城县随官屯镇242省道与纬五路交叉带西100米",
+      "brand": "圆通速递 EXPRESS YT",
+      "city": "菏泽市",
+      "sourceSheetRow": 45,
+      "sourceTitle": "菏泽市快递企业法人信息名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/2797f52092ea4301905ffc26d9acde00.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    }
+  ]
+}

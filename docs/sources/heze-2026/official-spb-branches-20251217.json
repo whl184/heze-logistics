@@ -1,0 +1,1014 @@
+{
+  "sourceTitle": "菏泽市快递企业分支机构名录",
+  "publisher": "菏泽市邮政管理局（山东省邮政管理局网站）",
+  "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+  "sourceDate": "2025-12-17",
+  "checkedAt": "2026-10-31",
+  "sourceFile": "official-spb-branches-20251217.xls",
+  "sha256": "e64c9408c0830038d8295d4b8b138c6dbc06c6457277ae138f2a8ff05e95b25c",
+  "sourceHeaders": [
+    "序号",
+    "企业名称",
+    "分支机构名称",
+    "分支机构名录号",
+    "企业地址",
+    "加盟品牌"
+  ],
+  "recordCount": 52,
+  "notes": [
+    "发布日期是2025-12-17；2026-10-31是本次检索/下载日期。",
+    "原表没有联系电话列，未添加总部热线或第三方历史电话。",
+    "属于备案/登记资料，不证明2026年持续营业、现场收寄或运输线路。",
+    "全部记录因缺电话单列，供后续与官方实时网点资料核对；未写入业务库。"
+  ],
+  "records": [
+    {
+      "sourceSerial": "1",
+      "companyName": "山东顺丰速运有限公司",
+      "name": "山东顺丰速运有限公司菏泽分拨中心",
+      "registrationId": "鲁邮20100273B0015F",
+      "address": "山东省菏泽市定陶区鲁西新区陈集镇陈孟路以南、 纸厂西路以东、钱塘路以北、规划道路以西菏泽交投现代粮油物流中心1#库、3#库",
+      "brand": "顺丰速运EXPRESS SF",
+      "sourceSheetRow": 3,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "2",
+      "companyName": "菏泽凯迅供应链有限公司",
+      "name": "菏泽凯迅供应链有限公司定陶分公司",
+      "registrationId": "鲁邮20210023B0007F",
+      "address": "山东省菏泽市定陶区范阳路北段返乡创业园院内6号仓库",
+      "brand": "极兔",
+      "sourceSheetRow": 4,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "2",
+      "companyName": "中国邮政速递物流股份有限公司",
+      "name": "中国邮政速递物流股份有限公司菏泽市分公司定陶区营业部",
+      "registrationId": "国邮20100028C13612F",
+      "address": "山东省菏泽市定陶区天中街道南城社区邮政仓储中心(原旭晨驾校院内)",
+      "brand": "EMS",
+      "sourceSheetRow": 5,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "3",
+      "companyName": "山东丹鸟物流科技有限公司",
+      "name": "山东丹鸟物流科技有限公司菏泽分公司",
+      "registrationId": "鲁邮20220160B0006F",
+      "address": "山东省菏泽市定陶区长江东路1-368号",
+      "brand": "菜鸟速递",
+      "sourceSheetRow": 6,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "3",
+      "companyName": "山东顺丰速运有限公司",
+      "name": "山东顺丰速运有限公司菏泽分拨中心",
+      "registrationId": "国邮20100031-19C0015F",
+      "address": "山东省菏泽市定陶区鲁西新区陈集镇陈孟路以南、纸厂西路以东、钱塘路以北、规划道路以西菏泽交投现代粮油物流中心1#库、3#库",
+      "brand": "顺丰速运EXPRESS SF",
+      "sourceSheetRow": 7,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "4",
+      "companyName": "山东德邦物流有限公司",
+      "name": "山东德邦物流有限公司菏泽分公司",
+      "registrationId": "鲁邮20140645B0256F",
+      "address": "山东省菏泽市定陶区陈集镇朱庄村传化公路港内",
+      "brand": "德邦快递 DEPPON EXPRESS",
+      "sourceSheetRow": 8,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "4",
+      "companyName": "菏泽市定陶区韵快达快递服务有限公司",
+      "name": "菏泽市定陶区韵快达快递服务有限公司第一分公司",
+      "registrationId": "鲁邮20130543B0001F",
+      "address": "山东省菏泽市定陶区滨河街道广州路南段商圣牡丹园院内",
+      "brand": "韵达",
+      "sourceSheetRow": 9,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "5",
+      "companyName": "中国邮政速递物流股份有限公司",
+      "name": "中国邮政速递物流股份有限公司菏泽市分公司定陶区营业部",
+      "registrationId": "国邮20100028A13612F",
+      "address": "山东省菏泽市定陶区天中街道南城社区邮政仓储中心(原旭晨驾校院内)",
+      "brand": "EMS",
+      "sourceSheetRow": 10,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "5",
+      "companyName": "中国邮政速递物流股份有限公司",
+      "name": "中国邮政速递物流股份有限公司菏泽市分公司曹县营业部",
+      "registrationId": "国邮20100028C13614F",
+      "address": "山东省菏泽市曹县青菏街道青岛中路1216号",
+      "brand": "EMS",
+      "sourceSheetRow": 11,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "6",
+      "companyName": "中国邮政速递物流股份有限公司",
+      "name": "中国邮政速递物流股份有限公司菏泽市分公司曹县营业部",
+      "registrationId": "国邮20100028A13614F",
+      "address": "山东省菏泽市曹县青菏街道青岛中路1216号",
+      "brand": "EMS",
+      "sourceSheetRow": 12,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "6",
+      "companyName": "菏泽市定陶区全通供应链有限公司",
+      "name": "菏泽市定陶区全通供应链有限公司曹县分公司",
+      "registrationId": "鲁邮20240049B0001F",
+      "address": "山东省菏泽市曹县磐石街道牛王庙行政村E裳小镇电商物流园5号",
+      "brand": "申通快递 STO EXPRESS",
+      "sourceSheetRow": 13,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "7",
+      "companyName": "山东顺丰速运有限公司",
+      "name": "山东顺丰速运有限公司曹县喜地城营业部",
+      "registrationId": "鲁邮20100273B0880F",
+      "address": "山东省菏泽市曹县青菏街道北邵村泰山路东侧四号楼111、113、115",
+      "brand": "顺丰速运EXPRESS SF",
+      "sourceSheetRow": 14,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "7",
+      "companyName": "山东京东快星供应链科技有限公司",
+      "name": "山东京东快星供应链科技有限公司第一分公司",
+      "registrationId": "鲁邮20171013B0293F",
+      "address": "山东省菏泽市曹县青菏街道北朱楼行政村昆仑山路青岛康源药业院内",
+      "brand": "JDL 京东物流",
+      "sourceSheetRow": 15,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "8",
+      "companyName": "中国邮政速递物流股份有限公司",
+      "name": "中国邮政速递物流股份有限公司菏泽市分公司单县营业部",
+      "registrationId": "国邮20100028C13884F",
+      "address": "山东省菏泽市单县园艺街道汇锦城工业地产产业园2#厂房",
+      "brand": "EMS",
+      "sourceSheetRow": 16,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "8",
+      "companyName": "单县中捷快递有限公司",
+      "name": "单县中捷快递有限公司开发区分公司",
+      "registrationId": "鲁邮20100132B0001F",
+      "address": "山东省菏泽市单县园艺街道经济开发区君子路北段路东德宸新能源院内",
+      "brand": "中通",
+      "sourceSheetRow": 17,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "9",
+      "companyName": "东明广通速递有限公司",
+      "name": "东明广通速递有限公司单县分公司",
+      "registrationId": "鲁邮20100054B0002F",
+      "address": "山东省菏泽市单县园艺街道滨河路北段路东维佳建材院内1号厂房",
+      "brand": "圆通速递 EXPRESS YT",
+      "sourceSheetRow": 18,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "9",
+      "companyName": "山东顺丰速运有限公司",
+      "name": "山东顺丰速运有限公司单县南环路营业部",
+      "registrationId": "鲁邮20100273B0862F",
+      "address": "山东省菏泽市单县开发区园艺路路西南环路路北",
+      "brand": "顺丰速运EXPRESS SF",
+      "sourceSheetRow": 19,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "10",
+      "companyName": "中国邮政速递物流股份有限公司",
+      "name": "中国邮政速递物流股份有限公司菏泽市分公司单县营业部",
+      "registrationId": "国邮20100028A13884F",
+      "address": "山东省菏泽市单县园艺街道汇锦城工业地产产业园2#厂房",
+      "brand": "EMS",
+      "sourceSheetRow": 20,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "10",
+      "companyName": "东明广通速递有限公司",
+      "name": "东明广通速递有限公司成武分公司",
+      "registrationId": "鲁邮20100054B0001F",
+      "address": "山东省菏泽市成武县永昌街道518国道张吕庄对过中正加油站东500米路南四号车间",
+      "brand": "圆通速递 EXPRESS YT",
+      "sourceSheetRow": 21,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "11",
+      "companyName": "中国邮政速递物流股份有限公司",
+      "name": "中国邮政速递物流股份有限公司菏泽市分公司成武县营业部",
+      "registrationId": "国邮20100028C13615F",
+      "address": "山东省菏泽市成武县永昌街道文亭街与千佛山路交叉口西300米路南(成武邮政院内)",
+      "brand": "EMS",
+      "sourceSheetRow": 22,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "11",
+      "companyName": "中国邮政速递物流股份有限公司",
+      "name": "中国邮政速递物流股份有限公司菏泽市分公司成武县营业部",
+      "registrationId": "国邮20100028A13615F",
+      "address": "山东省菏泽市成武县永昌街道文亭街与千佛山路交叉口西300米路南(成武邮政院内)",
+      "brand": "EMS",
+      "sourceSheetRow": 23,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "12",
+      "companyName": "成武县韵达快运有限公司",
+      "name": "成武县韵达快运有限公司永昌第一分公司",
+      "registrationId": "鲁邮20120528B0001F",
+      "address": "山东省菏泽市成武县永昌街道办事处千佛山路驰开苑酒店院内2号仓库",
+      "brand": "韵达",
+      "sourceSheetRow": 24,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "12",
+      "companyName": "东明高益仓储物流有限公司",
+      "name": "东明高益仓储物流有限公司郓城分公司",
+      "registrationId": "鲁邮20220067B0001F",
+      "address": "山东省菏泽市郓城县经济开发区亿万汽车配件制造有限公司院内12号车间",
+      "brand": "极兔",
+      "sourceSheetRow": 25,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "13",
+      "companyName": "中国邮政速递物流股份有限公司",
+      "name": "中国邮政速递物流股份有限公司菏泽市分公司郓城县营业部",
+      "registrationId": "国邮20100028C13616F",
+      "address": "山东省菏泽市郓城县郓州街道经济开发区创业路4号国家电网郓城电力培训中心往西100米路南",
+      "brand": "EMS",
+      "sourceSheetRow": 26,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "13",
+      "companyName": "中国邮政速递物流股份有限公司",
+      "name": "中国邮政速递物流股份有限公司菏泽市分公司郓城县营业部",
+      "registrationId": "国邮20100028A13616F",
+      "address": "山东省菏泽市郓城县郓州街道经济开发区创业路4号国家电网郓城电力培训中心往西100米路南",
+      "brand": "EMS",
+      "sourceSheetRow": 27,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "14",
+      "companyName": "郓城县韵达快递有限公司",
+      "name": "郓城县韵达快递有限公司开发区分公司",
+      "registrationId": "鲁邮20160825B0002F",
+      "address": "山东省菏泽市郓城县经济开发区南三路陆港韵梦小镇仓储中心1号商铺",
+      "brand": "韵达",
+      "sourceSheetRow": 28,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "14",
+      "companyName": "山东顺丰速运有限公司",
+      "name": "山东顺丰速运有限公司菏泽分公司鄄城营业部",
+      "registrationId": "鲁邮20100273B0861F",
+      "address": "山东省菏泽市鄄城县古泉街道舜王路与人民街交叉路口北360米路西",
+      "brand": "顺丰速运EXPRESS SF",
+      "sourceSheetRow": 29,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "15",
+      "companyName": "中外运—敦豪国际航空快件有限公司",
+      "name": "中外运-敦豪国际航空快件有限公司菏泽鄄城分公司",
+      "registrationId": "国邮20100146A0067F",
+      "address": "山东省菏泽市鄄城县鄄城鄄十路与建设路交接处和谐家园14号房",
+      "brand": "DHL",
+      "sourceSheetRow": 30,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "15",
+      "companyName": "中国邮政速递物流股份有限公司",
+      "name": "中国邮政速递物流股份有限公司菏泽市分公司鄄城县营业部",
+      "registrationId": "国邮20100028C13613F",
+      "address": "山东省菏泽市鄄城县陈王街道凤凰路西与黄河大街南",
+      "brand": "EMS",
+      "sourceSheetRow": 31,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "16",
+      "companyName": "中外运—敦豪国际航空快件有限公司",
+      "name": "中外运-敦豪国际航空快件有限公司菏泽鄄城分公司",
+      "registrationId": "国邮20100146C0067F",
+      "address": "山东省菏泽市鄄城县鄄城鄄十路与建设路交接处和谐家园14号房",
+      "brand": "DHL",
+      "sourceSheetRow": 32,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "16",
+      "companyName": "山东京东快星供应链科技有限公司",
+      "name": "山东京东快星供应链科技有限公司鄄城分公司",
+      "registrationId": "鲁邮20171013B0290F",
+      "address": "山东省菏泽市鄄城县古泉街道办事处北环路泰丰检测站内",
+      "brand": "JDL 京东物流",
+      "sourceSheetRow": 33,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "17",
+      "companyName": "中国邮政速递物流股份有限公司",
+      "name": "中国邮政速递物流股份有限公司菏泽市分公司鄄城县营业部",
+      "registrationId": "国邮20100028A13613F",
+      "address": "山东省菏泽市鄄城县陈王街道凤凰路西与黄河大街南",
+      "brand": "EMS",
+      "sourceSheetRow": 34,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "17",
+      "companyName": "中国邮政速递物流股份有限公司",
+      "name": "中国邮政速递物流股份有限公司菏泽市分公司东明县营业部",
+      "registrationId": "国邮20100028C13883F",
+      "address": "山东省菏泽市东明县五四路东段北侧",
+      "brand": "EMS",
+      "sourceSheetRow": 35,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "18",
+      "companyName": "东明申通快递有限公司",
+      "name": "东明申通快递有限公司鄄城县分公司",
+      "registrationId": "鲁邮20220025B0001F",
+      "address": "东明县山东省菏泽市鄄城县陈王街道办事处雷泽大道与黄河大街交叉口北360米路西",
+      "brand": "申通快递 STO EXPRESS",
+      "sourceSheetRow": 36,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "18",
+      "companyName": "中国邮政速递物流股份有限公司",
+      "name": "中国邮政速递物流股份有限公司菏泽市分公司东明县营业部",
+      "registrationId": "国邮20100028A13883F",
+      "address": "山东省菏泽市东明县五四路东段北侧",
+      "brand": "EMS",
+      "sourceSheetRow": 37,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "19",
+      "companyName": "中国邮政速递物流股份有限公司",
+      "name": "中国邮政速递物流股份有限公司菏泽市分公司巨野县营业部",
+      "registrationId": "国邮20100028C13882F",
+      "address": "山东省菏泽市巨野县凤凰街道办事处金山路中段路西",
+      "brand": "EMS",
+      "sourceSheetRow": 38,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "19",
+      "companyName": "山东京东快星供应链科技有限公司",
+      "name": "山东京东快星供应链科技有限公司巨野第一分公司",
+      "registrationId": "鲁邮20171013B0291F",
+      "address": "山东省菏泽市巨野县永丰办青年路东段路南",
+      "brand": "JDL 京东物流",
+      "sourceSheetRow": 39,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "20",
+      "companyName": "中国邮政速递物流股份有限公司",
+      "name": "中国邮政速递物流股份有限公司菏泽市分公司巨野县营业部",
+      "registrationId": "国邮20100028A13882F",
+      "address": "山东省菏泽市巨野县凤凰街道办事处金山路中段路西",
+      "brand": "EMS",
+      "sourceSheetRow": 40,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "20",
+      "companyName": "山东飞凫国际物流有限公司",
+      "name": "山东飞凫国际物流有限公司菏泽分公司",
+      "registrationId": "国邮20180753C0004F",
+      "address": "山东省菏泽市牡丹区开发区丹阳东路天华领秀城东门E3号楼01013号",
+      "brand": "翀豪",
+      "sourceSheetRow": 41,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "21",
+      "companyName": "山东顺丰速运有限公司",
+      "name": "山东顺丰速运有限公司菏泽分公司",
+      "registrationId": "国邮20100031-19C0004F",
+      "address": "山东省菏泽市牡丹区迎宾路香格里拉三期嘉园1号楼01022号",
+      "brand": "顺丰速运EXPRESS SF",
+      "sourceSheetRow": 42,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "21",
+      "companyName": "山东京东快星供应链科技有限公司",
+      "name": "山东京东快星供应链科技有限公司菏泽第一分公司",
+      "registrationId": "鲁邮20171013B0116F",
+      "address": "山东省菏泽市牡丹区陈集镇长江东路2888号中铂物流园内3号库房",
+      "brand": "JDL 京东物流",
+      "sourceSheetRow": 43,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "22",
+      "companyName": "山东京东快星供应链科技有限公司",
+      "name": "山东京东快星供应链科技有限公司菏泽开发区营业部",
+      "registrationId": "鲁邮20171013B0292F",
+      "address": "山东省菏泽市牡丹区丹阳东路与广州路交叉口东南200米樱花五金院内",
+      "brand": "JDL 京东物流",
+      "sourceSheetRow": 44,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "22",
+      "companyName": "山东京东快星供应链科技有限公司",
+      "name": "山东京东快星供应链科技有限公司菏泽国华营业部",
+      "registrationId": "鲁邮20171013B0115F",
+      "address": "山东省菏泽市牡丹区长江路与广州路交叉口北150米路东芙蓉小镇旁",
+      "brand": "JDL 京东物流",
+      "sourceSheetRow": 45,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "23",
+      "companyName": "菏泽凯迅供应链有限公司",
+      "name": "菏泽凯迅供应链有限公司福泽分公司",
+      "registrationId": "鲁邮20210023B0008F",
+      "address": "山东省菏泽市牡丹区牡丹工业园曹州西路",
+      "brand": "极兔",
+      "sourceSheetRow": 46,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "23",
+      "companyName": "中国邮政速递物流股份有限公司",
+      "name": "中国邮政速递物流股份有限公司菏泽市分公司",
+      "registrationId": "国邮20100028C13881F",
+      "address": "山东省菏泽市牡丹区中华东路火车站北临",
+      "brand": "EMS",
+      "sourceSheetRow": 47,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "24",
+      "companyName": "中国邮政速递物流股份有限公司",
+      "name": "中国邮政速递物流股份有限公司菏泽市分公司邮件处理中心",
+      "registrationId": "国邮20100028A15367F",
+      "address": "山东省菏泽市牡丹区皇镇乡淮河路济铁物流园南100米",
+      "brand": "EMS",
+      "sourceSheetRow": 48,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "24",
+      "companyName": "山东京东快星供应链科技有限公司",
+      "name": "山东京东快星供应链科技有限公司菏泽长江路分公司",
+      "registrationId": "鲁邮20171013B0289F",
+      "address": "山东省菏泽市牡丹区长江路永和家园向西50米路北",
+      "brand": "JDL 京东物流",
+      "sourceSheetRow": 49,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "25",
+      "companyName": "东明高益仓储物流有限公司",
+      "name": "东明高益仓储物流有限公司鲁西新区分公司",
+      "registrationId": "鲁邮20220067B0002F",
+      "address": "山东省菏泽市牡丹区鲁西新区万福街道昆明路西侧、大学路北侧山东良艺化工新材料有限公司院内C区四号厂房",
+      "brand": "极兔",
+      "sourceSheetRow": 50,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "25",
+      "companyName": "山东顺丰速运有限公司",
+      "name": "山东顺丰速运有限公司菏泽分公司",
+      "registrationId": "鲁邮20100273B0004F",
+      "address": "山东省菏泽市牡丹区迎宾路香格里拉三期嘉园1号楼01022号",
+      "brand": "顺丰速运EXPRESS SF",
+      "sourceSheetRow": 51,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "26",
+      "companyName": "中国邮政速递物流股份有限公司",
+      "name": "中国邮政速递物流股份有限公司菏泽市分公司",
+      "registrationId": "国邮20100028A13881F",
+      "address": "山东省菏泽市牡丹区中华东路火车站北临",
+      "brand": "EMS",
+      "sourceSheetRow": 52,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "26",
+      "companyName": "郓城昌通速递有限公司",
+      "name": "郓城昌通速递有限公司郓城开发区仓储中心",
+      "registrationId": "鲁邮20100053B0001F",
+      "address": "山东省菏泽市郓城县经济开发区工业四路北段",
+      "brand": "圆通速递 EXPRESS YT",
+      "sourceSheetRow": 53,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    },
+    {
+      "sourceSerial": "27",
+      "companyName": "郓城县申通快递服务有限公司",
+      "name": "郓城县申通快递服务有限公司开发区店",
+      "registrationId": "鲁邮20100035B0001F",
+      "address": "山东省菏泽市郓城县工业园区电厂南路对过",
+      "brand": "申通快递 STO EXPRESS",
+      "sourceSheetRow": 54,
+      "sourceTitle": "菏泽市快递企业分支机构名录",
+      "sourceUrl": "https://sd.spb.gov.cn/sdsyzglj/c103715/202512/e87cfdfac07f48f5a4f4e283f2328a95.shtml",
+      "sourceDate": "2025-12-17",
+      "checkedAt": "2026-10-31",
+      "phone": null,
+      "missingFields": [
+        "phone"
+      ],
+      "canImportAsCallableStation": false,
+      "evidenceType": "official-government-register"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "rawPhoneRows": 467,
+  "source1PhoneRows": 218,
+  "source2PhoneCells": 249,
+  "stationsAfterMerge": 257,
+  "publishedCompletePhones": 276,
+  "needsReviewItems": 114,
+  "byPark": {
+    "亿联停车场": 18,
+    "商品城停车场": 69,
+    "康庄物流中心东区": 29,
+    "康庄物流中心北区": 76,
+    "建材市场（黄河路）": 7,
+    "李庄停车场": 58
+  },
+  "note": "仅转录公开历史资料，未逐号电话核实。名称/电话已双次OCR辅助和重点原图复核；目的地未全部人工核对，疑点保留needs-review。",
+  "importReadyStations": 241,
+  "phoneConflictStations": 16,
+  "phoneConflictCandidates": 35,
+  "reviewCounts": {
+    "destinations": 92,
+    "multiple_phones": 16,
+    "phone": 6
+  },
+  "importReadyNote": "import-ready-records.json 只保留无完整号码分歧的站点，且剔除有疑点来源行的目的地。仍是历史转录数据，未电话核验。phone-conflicts.json 不应作为当前有效号码自动导入。"
+}

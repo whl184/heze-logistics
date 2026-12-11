@@ -1,0 +1,44 @@
+[
+  {
+    "name": "",
+    "rawPhone": "",
+    "sourceUrl": "https://mp.weixin.qq.com/s/WogJ-3HNkJ9Ku3oeFUxb7w",
+    "sourceDate": "2024-04-17",
+    "sourceImage": "docs/sources/heze-directory/article-2-image-01.jpg",
+    "sourceLocation": "第7行第10格",
+    "sourceSnippet": " | ",
+    "ocrConfidence": {
+      "name": 0.0,
+      "phone": 0.0
+    },
+    "reason": "原图空格，无物流联系人"
+  },
+  {
+    "name": "黄河路",
+    "rawPhone": "黄河始",
+    "sourceUrl": "https://mp.weixin.qq.com/s/WogJ-3HNkJ9Ku3oeFUxb7w",
+    "sourceDate": "2024-04-17",
+    "sourceImage": "docs/sources/heze-directory/article-2-image-01.jpg",
+    "sourceLocation": "第27行第9格",
+    "sourceSnippet": "黄河路 | 黄河始",
+    "ocrConfidence": {
+      "name": 0.6329043010870615,
+      "phone": 0.6197316547234853
+    },
+    "reason": "仅为黄河路地址字样，无可核实公司名称和电话号码"
+  },
+  {
+    "name": "制版电话",
+    "rawPhone": "19153079799",
+    "sourceUrl": "https://mp.weixin.qq.com/s/WogJ-3HNkJ9Ku3oeFUxb7w",
+    "sourceDate": "2024-04-17",
+    "reason": "版面制作联系号码，不是物流站点，不导入"
+  },
+  {
+    "name": "公众号查询微信号",
+    "rawPhone": "a15335304070",
+    "sourceUrl": "https://mp.weixin.qq.com/s/WogJ-3HNkJ9Ku3oeFUxb7w",
+    "sourceDate": "2024-04-17",
+    "reason": "公众号客服查询微信号，不是物流站点电话，不导入"
+  }
+]

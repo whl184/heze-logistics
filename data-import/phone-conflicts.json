@@ -1,0 +1,867 @@
+[
+  {
+    "name": "爱国者一号",
+    "address": "亿联停车场",
+    "phones": [
+      "18953093389",
+      "15865890800"
+    ],
+    "destinations": [
+      "保宁",
+      "东王店",
+      "姑庵",
+      "汶上",
+      "宝峰",
+      "大田集",
+      "王集",
+      "刘楼"
+    ],
+    "sourceUrl": "https://mp.weixin.qq.com/s/TfRRFSUQVeuVIyqB--hPtw",
+    "sourceDate": "2024-05-10",
+    "sourceImage": "docs/sources/heze-directory/article-1-image-01.jpg",
+    "sourceLocation": "第8行",
+    "sourceSnippet": "爱国者一号 | 18953093389 | 途经地址OCR：保宁、东王店、姑庵、汶上、宝峰、大田集、王集、刘楼",
+    "ocrConfidence": {
+      "name": 0.9974818706512452,
+      "phone": 0.9990690133788369
+    },
+    "sourceNote": "article-1-image-01.jpg 第8行：爱国者一号 | 18953093389；article-2-image-01.jpg 第9行第9格：爱国者壹号 | 15865890800",
+    "notes": "2024年历史通讯录，联系人、号码和营业状态尚未实时核实；园区名为原图地址分组，未补街道门牌。 途经地址按原图经营方向整理，不代表司机、车辆、班次或有序经停路线。",
+    "aliases": [
+      "爱国者壹号"
+    ],
+    "sourceEvidence": [
+      {
+        "sourceUrl": "https://mp.weixin.qq.com/s/TfRRFSUQVeuVIyqB--hPtw",
+        "sourceDate": "2024-05-10",
+        "sourceImage": "docs/sources/heze-directory/article-1-image-01.jpg",
+        "sourceLocation": "第8行",
+        "sourceSnippet": "爱国者一号 | 18953093389 | 途经地址OCR：保宁、东王店、姑庵、汶上、宝峰、大田集、王集、刘楼"
+      },
+      {
+        "sourceUrl": "https://mp.weixin.qq.com/s/WogJ-3HNkJ9Ku3oeFUxb7w",
+        "sourceDate": "2024-04-17",
+        "sourceImage": "docs/sources/heze-directory/article-2-image-01.jpg",
+        "sourceLocation": "第9行第9格",
+        "sourceSnippet": "爱国者壹号 | 15865890800"
+      }
+    ],
+    "verificationStatus": "phone_conflict",
+    "destinationReviewRequired": false
+  },
+  {
+    "name": "888物流",
+    "address": "商品城停车场",
+    "phones": [
+      "15020447333",
+      "0530-5891567"
+    ],
+    "destinations": [
+      "吴店",
+      "白虎路口",
+      "吕集",
+      "高庄",
+      "李庄集",
+      "李村集"
+    ],
+    "sourceUrl": "https://mp.weixin.qq.com/s/TfRRFSUQVeuVIyqB--hPtw",
+    "sourceDate": "2024-05-10",
+    "sourceImage": "docs/sources/heze-directory/article-1-image-03.jpg",
+    "sourceLocation": "第40行",
+    "sourceSnippet": "888物流 | 15020447333 | 途经地址OCR：吴店、白虎路口、吕集、高庄、李庄集、李村集",
+    "ocrConfidence": {
+      "name": 0.9997906446456909,
+      "phone": 0.9985630783167753
+    },
+    "sourceNote": "article-1-image-03.jpg 第40行：888物流 | 15020447333；article-2-image-01.jpg 第1行第3格：888物流 | 05305891567",
+    "notes": "2024年历史通讯录，联系人、号码和营业状态尚未实时核实；园区名为原图地址分组，未补街道门牌。 途经地址按原图经营方向整理，不代表司机、车辆、班次或有序经停路线。",
+    "aliases": [],
+    "sourceEvidence": [
+      {
+        "sourceUrl": "https://mp.weixin.qq.com/s/TfRRFSUQVeuVIyqB--hPtw",
+        "sourceDate": "2024-05-10",
+        "sourceImage": "docs/sources/heze-directory/article-1-image-03.jpg",
+        "sourceLocation": "第40行",
+        "sourceSnippet": "888物流 | 15020447333 | 途经地址OCR：吴店、白虎路口、吕集、高庄、李庄集、李村集"
+      },
+      {
+        "sourceUrl": "https://mp.weixin.qq.com/s/WogJ-3HNkJ9Ku3oeFUxb7w",
+        "sourceDate": "2024-04-17",
+        "sourceImage": "docs/sources/heze-directory/article-2-image-01.jpg",
+        "sourceLocation": "第1行第3格",
+        "sourceSnippet": "888物流 | 05305891567"
+      }
+    ],
+    "verificationStatus": "phone_conflict",
+    "destinationReviewRequired": false
+  },
+  {
+    "name": "和平物流",
+    "address": "商品城停车场",
+    "phones": [
+      "18265032688",
+      "15169785009",
+      "18865005167",
+      "18265068388",
+      "15020506208"
+    ],
+    "destinations": [
+      "吴店",
+      "高庄",
+      "李村",
+      "李庄集",
+      "临卜",
+      "双庙",
+      "董口",
+      "葛庄",
+      "舜城",
+      "鲁王仓",
+      "郑营",
+      "吉山",
+      "大",
+      "左营",
+      "李进士",
+      "旧城",
+      "刘寨",
+      "小留",
+      "黄堤",
+      "什集",
+      "白集",
+      "富春",
+      "鄄城",
+      "马寨",
+      "彭楼",
+      "闫什口",
+      "引马",
+      "红船",
+      "陈坡",
+      "水堡",
+      "凤凰"
+    ],
+    "sourceUrl": "https://mp.weixin.qq.com/s/TfRRFSUQVeuVIyqB--hPtw",
+    "sourceDate": "2024-05-10",
+    "sourceImage": "docs/sources/heze-directory/article-1-image-03.jpg",
+    "sourceLocation": "第25行",
+    "sourceSnippet": "和平物流 | 18265032688 | 途经地址OCR：吴店、高庄、李村、李庄集、临卜、双庙、董口、葛庄",
+    "ocrConfidence": {
+      "name": 0.9998277723789215,
+      "phone": 0.9991156133738431
+    },
+    "sourceNote": "article-1-image-03.jpg 第25行：和平物流 | 18265032688；article-1-image-03.jpg 第26行：和平物流 | 15169785009；article-1-image-03.jpg 第27行：和平物流 | 18865005167；article-1-image-03.jpg 第28行：和平物流 | 18265068388；article-2-image-01.jpg 第5行第3格：和平物流 | 15020506208",
+    "notes": "2024年历史通讯录，联系人、号码和营业状态尚未实时核实；园区名为原图地址分组，未补街道门牌。 途经地址按原图经营方向整理，不代表司机、车辆、班次或有序经停路线。",
+    "aliases": [],
+    "sourceEvidence": [
+      {
+        "sourceUrl": "https://mp.weixin.qq.com/s/TfRRFSUQVeuVIyqB--hPtw",
+        "sourceDate": "2024-05-10",
+        "sourceImage": "docs/sources/heze-directory/article-1-image-03.jpg",
+        "sourceLocation": "第25行",
+        "sourceSnippet": "和平物流 | 18265032688 | 途经地址OCR：吴店、高庄、李村、李庄集、临卜、双庙、董口、葛庄"
+      },
+      {
+        "sourceUrl": "https://mp.weixin.qq.com/s/TfRRFSUQVeuVIyqB--hPtw",
+        "sourceDate": "2024-05-10",
+        "sourceImage": "docs/sources/heze-directory/article-1-image-03.jpg",
+        "sourceLocation": "第26行",
+        "sourceSnippet": "和平物流 | 15169785009 | 途经地址OCR：舜城、鲁王仓、郑营、吉山、大、左营、李进士、旧城"
+      },
+      {
+        "sourceUrl": "https://mp.weixin.qq.com/s/TfRRFSUQVeuVIyqB--hPtw",
+        "sourceDate": "2024-05-10",
+        "sourceImage": "docs/sources/heze-directory/article-1-image-03.jpg",
+        "sourceLocation": "第27行",
+        "sourceSnippet": "和平物流 | 18865005167 | 途经地址OCR：刘寨、小留、黄堤、什集、白集、富春、鄄城"
+      },
+      {
+        "sourceUrl": "https://mp.weixin.qq.com/s/TfRRFSUQVeuVIyqB--hPtw",
+        "sourceDate": "2024-05-10",
+        "sourceImage": "docs/sources/heze-directory/article-1-image-03.jpg",
+        "sourceLocation": "第28行",
+        "sourceSnippet": "和平物流 | 18265068388 | 途经地址OCR：马寨、彭楼、闫什口、引马、红船、陈坡、水堡、凤凰"
+      },
+      {
+        "sourceUrl": "https://mp.weixin.qq.com/s/WogJ-3HNkJ9Ku3oeFUxb7w",
+        "sourceDate": "2024-04-17",
+        "sourceImage": "docs/sources/heze-directory/article-2-image-01.jpg",
+        "sourceLocation": "第5行第3格",
+        "sourceSnippet": "和平物流 | 15020506208"
+      }
+    ],
+    "verificationStatus": "phone_conflict",
+    "destinationReviewRequired": true
+  },
+  {
+    "name": "大千物流",
+    "address": "商品城停车场",
+    "phones": [
+      "13287493377",
+      "13287498377"
+    ],
+    "destinations": [
+      "都司",
+      "徐庄",
+      "胡集",
+      "黄安",
+      "武安",
+      "郭屯",
+      "随官屯",
+      "丁里长",
+      "芦营",
+      "晃庄"
+    ],
+    "sourceUrl": "https://mp.weixin.qq.com/s/TfRRFSUQVeuVIyqB--hPtw",
+    "sourceDate": "2024-05-10",
+    "sourceImage": "docs/sources/heze-directory/article-1-image-03.jpg",
+    "sourceLocation": "第41行",
+    "sourceSnippet": "大千物流 | 13287493377 | 途经地址OCR：都司、徐庄、胡集、黄安、武安、郭屯、随官屯、丁里长、芦营、晃庄",
+    "ocrConfidence": {
+      "name": 0.981037974357605,
+      "phone": 0.9986753734675321
+    },
+    "sourceNote": "article-1-image-03.jpg 第41行：大千物流 | 13287493377；article-2-image-01.jpg 第2行第10格：大千物流 | 13287498377",
+    "notes": "2024年历史通讯录，联系人、号码和营业状态尚未实时核实；园区名为原图地址分组，未补街道门牌。 途经地址按原图经营方向整理，不代表司机、车辆、班次或有序经停路线。 部分途经地文字待核对，详见needs-review.json和原图。",
+    "aliases": [],
+    "sourceEvidence": [
+      {
+        "sourceUrl": "https://mp.weixin.qq.com/s/TfRRFSUQVeuVIyqB--hPtw",
+        "sourceDate": "2024-05-10",
+        "sourceImage": "docs/sources/heze-directory/article-1-image-03.jpg",
+        "sourceLocation": "第41行",
+        "sourceSnippet": "大千物流 | 13287493377 | 途经地址OCR：都司、徐庄、胡集、黄安、武安、郭屯、随官屯、丁里长、芦营、晃庄"
+      },
+      {
+        "sourceUrl": "https://mp.weixin.qq.com/s/WogJ-3HNkJ9Ku3oeFUxb7w",
+        "sourceDate": "2024-04-17",
+        "sourceImage": "docs/sources/heze-directory/article-2-image-01.jpg",
+        "sourceLocation": "第2行第10格",
+        "sourceSnippet": "大千物流 | 13287498377"
+      }
+    ],
+    "verificationStatus": "phone_conflict",
+    "destinationReviewRequired": true
+  },
+  {
+    "name": "奋斗物流",
+    "address": "商品城停车场",
+    "phones": [
+      "19846881659",
+      "15122634868"
+    ],
+    "destinations": [
+      "杜堂",
+      "东王店",
+      "黄店",
+      "姑庵",
+      "汶上",
+      "南鲁",
+      "党集",
+      "伯乐",
+      "大田集"
+    ],
+    "sourceUrl": "https://mp.weixin.qq.com/s/TfRRFSUQVeuVIyqB--hPtw",
+    "sourceDate": "2024-05-10",
+    "sourceImage": "docs/sources/heze-directory/article-1-image-03.jpg",
+    "sourceLocation": "第33行",
+    "sourceSnippet": "奋斗物流 | 19846881659 | 途经地址OCR：杜堂、东王店、黄店、姑庵、汶上、南鲁、党集、伯乐、大田集",
+    "ocrConfidence": {
+      "name": 0.9995424151420593,
+      "phone": 0.9989858323877508
+    },
+    "sourceNote": "article-1-image-03.jpg 第33行：奋斗物流 | 19846881659；article-2-image-01.jpg 第1行第10格：奋斗物流 | 15122634868",
+    "notes": "2024年历史通讯录，联系人、号码和营业状态尚未实时核实；园区名为原图地址分组，未补街道门牌。 途经地址按原图经营方向整理，不代表司机、车辆、班次或有序经停路线。",
+    "aliases": [],
+    "sourceEvidence": [
+      {
+        "sourceUrl": "https://mp.weixin.qq.com/s/TfRRFSUQVeuVIyqB--hPtw",
+        "sourceDate": "2024-05-10",
+        "sourceImage": "docs/sources/heze-directory/article-1-image-03.jpg",
+        "sourceLocation": "第33行",
+        "sourceSnippet": "奋斗物流 | 19846881659 | 途经地址OCR：杜堂、东王店、黄店、姑庵、汶上、南鲁、党集、伯乐、大田集"
+      },
+      {
+        "sourceUrl": "https://mp.weixin.qq.com/s/WogJ-3HNkJ9Ku3oeFUxb7w",
+        "sourceDate": "2024-04-17",
+        "sourceImage": "docs/sources/heze-directory/article-2-image-01.jpg",
+        "sourceLocation": "第1行第10格",
+        "sourceSnippet": "奋斗物流 | 15122634868"
+      }
+    ],
+    "verificationStatus": "phone_conflict",
+    "destinationReviewRequired": false
+  },
+  {
+    "name": "承诺物流",
+    "address": "商品城停车场",
+    "phones": [
+      "13853008845",
+      "13383008845"
+    ],
+    "destinations": [
+      "侯集",
+      "都司",
+      "徐庄",
+      "马垓",
+      "胡集",
+      "黄安",
+      "徐垓",
+      "唐庙",
+      "三屯",
+      "武安",
+      "华营",
+      "双桥",
+      "郭庄",
+      "陈坡",
+      "红船"
+    ],
+    "sourceUrl": "https://mp.weixin.qq.com/s/TfRRFSUQVeuVIyqB--hPtw",
+    "sourceDate": "2024-05-10",
+    "sourceImage": "docs/sources/heze-directory/article-1-image-03.jpg",
+    "sourceLocation": "第58行",
+    "sourceSnippet": "承诺物流 | 13853008845 | 途经地址OCR：侯集、都司、徐庄、马垓、胡集、黄安、徐垓、唐庙、三屯、武安、华营、双桥、郸城、郭庄、陈坡、红船",
+    "ocrConfidence": {
+      "name": 0.9999825060367584,
+      "phone": 0.9846569408069957
+    },
+    "sourceNote": "article-1-image-03.jpg 第58行：承诺物流 | 13853008845；article-2-image-01.jpg 第2行第6格：承诺物流 | 13383008845",
+    "notes": "2024年历史通讯录，联系人、号码和营业状态尚未实时核实；园区名为原图地址分组，未补街道门牌。 途经地址按原图经营方向整理，不代表司机、车辆、班次或有序经停路线。 部分途经地文字待核对，详见needs-review.json和原图。",
+    "aliases": [],
+    "sourceEvidence": [
+      {
+        "sourceUrl": "https://mp.weixin.qq.com/s/TfRRFSUQVeuVIyqB--hPtw",
+        "sourceDate": "2024-05-10",
+        "sourceImage": "docs/sources/heze-directory/article-1-image-03.jpg",
+        "sourceLocation": "第58行",
+        "sourceSnippet": "承诺物流 | 13853008845 | 途经地址OCR：侯集、都司、徐庄、马垓、胡集、黄安、徐垓、唐庙、三屯、武安、华营、双桥、郸城、郭庄、陈坡、红船"
+      },
+      {
+        "sourceUrl": "https://mp.weixin.qq.com/s/WogJ-3HNkJ9Ku3oeFUxb7w",
+        "sourceDate": "2024-04-17",
+        "sourceImage": "docs/sources/heze-directory/article-2-image-01.jpg",
+        "sourceLocation": "第2行第6格",
+        "sourceSnippet": "承诺物流 | 13383008845"
+      }
+    ],
+    "verificationStatus": "phone_conflict",
+    "destinationReviewRequired": true
+  },
+  {
+    "name": "方圆物流",
+    "address": "商品城停车场",
+    "phones": [
+      "15853091210",
+      "18765409939"
+    ],
+    "destinations": [
+      "吕陵",
+      "陆圈",
+      "武胜桥",
+      "海头集",
+      "崔寨",
+      "菜园集",
+      "高村",
+      "马寨",
+      "李屯",
+      "玉皇新村"
+    ],
+    "sourceUrl": "https://mp.weixin.qq.com/s/TfRRFSUQVeuVIyqB--hPtw",
+    "sourceDate": "2024-05-10",
+    "sourceImage": "docs/sources/heze-directory/article-1-image-03.jpg",
+    "sourceLocation": "第38行",
+    "sourceSnippet": "方圆物流 | 15853091210 | 途经地址OCR：吕陵、陆圈、武胜桥、海头集、崔寨、菜园集、高村、马寨、李屯、玉皇新村",
+    "ocrConfidence": {
+      "name": 0.9989588558673859,
+      "phone": 0.9992627393115651
+    },
+    "sourceNote": "article-1-image-03.jpg 第38行：方圆物流 | 15853091210；article-2-image-01.jpg 第5行第9格：方圆物流 | 18765409939",
+    "notes": "2024年历史通讯录，联系人、号码和营业状态尚未实时核实；园区名为原图地址分组，未补街道门牌。 途经地址按原图经营方向整理，不代表司机、车辆、班次或有序经停路线。",
+    "aliases": [],
+    "sourceEvidence": [
+      {
+        "sourceUrl": "https://mp.weixin.qq.com/s/TfRRFSUQVeuVIyqB--hPtw",
+        "sourceDate": "2024-05-10",
+        "sourceImage": "docs/sources/heze-directory/article-1-image-03.jpg",
+        "sourceLocation": "第38行",
+        "sourceSnippet": "方圆物流 | 15853091210 | 途经地址OCR：吕陵、陆圈、武胜桥、海头集、崔寨、菜园集、高村、马寨、李屯、玉皇新村"
+      },
+      {
+        "sourceUrl": "https://mp.weixin.qq.com/s/WogJ-3HNkJ9Ku3oeFUxb7w",
+        "sourceDate": "2024-04-17",
+        "sourceImage": "docs/sources/heze-directory/article-2-image-01.jpg",
+        "sourceLocation": "第5行第9格",
+        "sourceSnippet": "方圆物流 | 18765409939"
+      }
+    ],
+    "verificationStatus": "phone_conflict",
+    "destinationReviewRequired": false
+  },
+  {
+    "name": "金渔快运",
+    "address": "商品城停车场",
+    "phones": [
+      "17661403446",
+      "15315606455"
+    ],
+    "destinations": [
+      "单县",
+      "谢集",
+      "李田楼",
+      "终兴",
+      "张集",
+      "时楼",
+      "孙溜",
+      "龙王庙",
+      "蔡堂",
+      "徐寨",
+      "郭村",
+      "莱河"
+    ],
+    "sourceUrl": "https://mp.weixin.qq.com/s/TfRRFSUQVeuVIyqB--hPtw",
+    "sourceDate": "2024-05-10",
+    "sourceImage": "docs/sources/heze-directory/article-1-image-03.jpg",
+    "sourceLocation": "第7行",
+    "sourceSnippet": "金渔快运 | 17661403446 | 途经地址OCR：单县、谢集、李田楼、终兴、张集、时楼、孙溜、龙王庙、蔡堂、徐寨、郭村、莱河",
+    "ocrConfidence": {
+      "name": 0.9998384863138199,
+      "phone": 0.9981739521026611
+    },
+    "sourceNote": "article-1-image-03.jpg 第7行：金渔快运 | 17661403446；article-1-image-03.jpg 第29行：金渔快运 | 15315606455；article-2-image-01.jpg 第6行第10格：金渔快运 | 17661403446",
+    "notes": "2024年历史通讯录，联系人、号码和营业状态尚未实时核实；园区名为原图地址分组，未补街道门牌。 途经地址按原图经营方向整理，不代表司机、车辆、班次或有序经停路线。",
+    "aliases": [],
+    "sourceEvidence": [
+      {
+        "sourceUrl": "https://mp.weixin.qq.com/s/TfRRFSUQVeuVIyqB--hPtw",
+        "sourceDate": "2024-05-10",
+        "sourceImage": "docs/sources/heze-directory/article-1-image-03.jpg",
+        "sourceLocation": "第7行",
+        "sourceSnippet": "金渔快运 | 17661403446 | 途经地址OCR：单县、谢集、李田楼、终兴、张集、时楼、孙溜、龙王庙、蔡堂、徐寨、郭村、莱河"
+      },
+      {
+        "sourceUrl": "https://mp.weixin.qq.com/s/TfRRFSUQVeuVIyqB--hPtw",
+        "sourceDate": "2024-05-10",
+        "sourceImage": "docs/sources/heze-directory/article-1-image-03.jpg",
+        "sourceLocation": "第29行",
+        "sourceSnippet": "金渔快运 | 15315606455 | 途经地址OCR：单县、李田楼、终兴、张集、时楼、孙溜、龙王庙、蔡堂、徐寨"
+      },
+      {
+        "sourceUrl": "https://mp.weixin.qq.com/s/WogJ-3HNkJ9Ku3oeFUxb7w",
+        "sourceDate": "2024-04-17",
+        "sourceImage": "docs/sources/heze-directory/article-2-image-01.jpg",
+        "sourceLocation": "第6行第10格",
+        "sourceSnippet": "金渔快运 | 17661403446"
+      }
+    ],
+    "verificationStatus": "phone_conflict",
+    "destinationReviewRequired": false
+  },
+  {
+    "name": "鲁泰物流",
+    "address": "商品城停车场",
+    "phones": [
+      "15054650008",
+      "18764510009"
+    ],
+    "destinations": [
+      "舜城",
+      "马寨",
+      "彭楼",
+      "闫什口",
+      "引马",
+      "红船",
+      "吉山",
+      "凤凰",
+      "刘寨",
+      "黄堤",
+      "关庙李",
+      "侯集"
+    ],
+    "sourceUrl": "https://mp.weixin.qq.com/s/TfRRFSUQVeuVIyqB--hPtw",
+    "sourceDate": "2024-05-10",
+    "sourceImage": "docs/sources/heze-directory/article-1-image-03.jpg",
+    "sourceLocation": "第42行",
+    "sourceSnippet": "鲁泰物流 | 15054650008 | 途经地址OCR：舜城、马寨、彭楼、闫什口、引马、红船、吉山、凤凰",
+    "ocrConfidence": {
+      "name": 0.9999536871910095,
+      "phone": 0.9994922767985951
+    },
+    "sourceNote": "article-1-image-03.jpg 第42行：鲁泰物流 | 15054650008；article-1-image-03.jpg 第43行：鲁泰物流 | 18764510009；article-2-image-01.jpg 第5行第8格：鲁泰二号 | 15054650008",
+    "notes": "2024年历史通讯录，联系人、号码和营业状态尚未实时核实；园区名为原图地址分组，未补街道门牌。 途经地址按原图经营方向整理，不代表司机、车辆、班次或有序经停路线。",
+    "aliases": [
+      "鲁泰二号"
+    ],
+    "sourceEvidence": [
+      {
+        "sourceUrl": "https://mp.weixin.qq.com/s/TfRRFSUQVeuVIyqB--hPtw",
+        "sourceDate": "2024-05-10",
+        "sourceImage": "docs/sources/heze-directory/article-1-image-03.jpg",
+        "sourceLocation": "第42行",
+        "sourceSnippet": "鲁泰物流 | 15054650008 | 途经地址OCR：舜城、马寨、彭楼、闫什口、引马、红船、吉山、凤凰"
+      },
+      {
+        "sourceUrl": "https://mp.weixin.qq.com/s/TfRRFSUQVeuVIyqB--hPtw",
+        "sourceDate": "2024-05-10",
+        "sourceImage": "docs/sources/heze-directory/article-1-image-03.jpg",
+        "sourceLocation": "第43行",
+        "sourceSnippet": "鲁泰物流 | 18764510009 | 途经地址OCR：刘寨、黄堤、关庙李、侯集"
+      },
+      {
+        "sourceUrl": "https://mp.weixin.qq.com/s/WogJ-3HNkJ9Ku3oeFUxb7w",
+        "sourceDate": "2024-04-17",
+        "sourceImage": "docs/sources/heze-directory/article-2-image-01.jpg",
+        "sourceLocation": "第5行第8格",
+        "sourceSnippet": "鲁泰二号 | 15054650008"
+      }
+    ],
+    "verificationStatus": "phone_conflict",
+    "destinationReviewRequired": true
+  },
+  {
+    "name": "凯迪物流",
+    "address": "康庄物流中心东区",
+    "phones": [
+      "15020225075",
+      "18905303498"
+    ],
+    "destinations": [
+      "双庙",
+      "独山",
+      "核桃园",
+      "狼山",
+      "仲山",
+      "巨野",
+      "五里墩",
+      "薛扶集",
+      "麒麟镇",
+      "卧龙山",
+      "嘉祥"
+    ],
+    "sourceUrl": "https://mp.weixin.qq.com/s/TfRRFSUQVeuVIyqB--hPtw",
+    "sourceDate": "2024-05-10",
+    "sourceImage": "docs/sources/heze-directory/article-1-image-05.jpg",
+    "sourceLocation": "第2行",
+    "sourceSnippet": "凯迪物流 | 15020225075 | 途经地址OCR：双庙、独山、核桃园、狼山、仲山",
+    "ocrConfidence": {
+      "name": 0.9991949051618576,
+      "phone": 0.9988776770505038
+    },
+    "sourceNote": "article-1-image-05.jpg 第2行：凯迪物流 | 15020225075；article-1-image-05.jpg 第3行：凯迪物流 | 18905303498；article-2-image-01.jpg 第18行第3格：凯迪物流 | 15020225075",
+    "notes": "2024年历史通讯录，联系人、号码和营业状态尚未实时核实；园区名为原图地址分组，未补街道门牌。 途经地址按原图经营方向整理，不代表司机、车辆、班次或有序经停路线。",
+    "aliases": [],
+    "sourceEvidence": [
+      {
+        "sourceUrl": "https://mp.weixin.qq.com/s/TfRRFSUQVeuVIyqB--hPtw",
+        "sourceDate": "2024-05-10",
+        "sourceImage": "docs/sources/heze-directory/article-1-image-05.jpg",
+        "sourceLocation": "第2行",
+        "sourceSnippet": "凯迪物流 | 15020225075 | 途经地址OCR：双庙、独山、核桃园、狼山、仲山"
+      },
+      {
+        "sourceUrl": "https://mp.weixin.qq.com/s/TfRRFSUQVeuVIyqB--hPtw",
+        "sourceDate": "2024-05-10",
+        "sourceImage": "docs/sources/heze-directory/article-1-image-05.jpg",
+        "sourceLocation": "第3行",
+        "sourceSnippet": "凯迪物流 | 18905303498 | 途经地址OCR：巨野、五里墩、薛扶集、麒麟镇、卧龙山、嘉祥"
+      },
+      {
+        "sourceUrl": "https://mp.weixin.qq.com/s/WogJ-3HNkJ9Ku3oeFUxb7w",
+        "sourceDate": "2024-04-17",
+        "sourceImage": "docs/sources/heze-directory/article-2-image-01.jpg",
+        "sourceLocation": "第18行第3格",
+        "sourceSnippet": "凯迪物流 | 15020225075"
+      }
+    ],
+    "verificationStatus": "phone_conflict",
+    "destinationReviewRequired": false
+  },
+  {
+    "name": "壹元物流",
+    "address": "康庄物流中心北区",
+    "phones": [
+      "13455458423",
+      "13375307715"
+    ],
+    "destinations": [
+      "鄄城",
+      "郑营",
+      "富春"
+    ],
+    "sourceUrl": "https://mp.weixin.qq.com/s/TfRRFSUQVeuVIyqB--hPtw",
+    "sourceDate": "2024-05-10",
+    "sourceImage": "docs/sources/heze-directory/article-1-image-04.jpg",
+    "sourceLocation": "第16行",
+    "sourceSnippet": "壹元物流 | 13455458423 | 途经地址OCR：鄄城、郑营、富春",
+    "ocrConfidence": {
+      "name": 0.9998106509447098,
+      "phone": 0.9988467964259061
+    },
+    "sourceNote": "article-1-image-04.jpg 第16行：壹元物流 | 13455458423；article-2-image-01.jpg 第11行第9格：壹元物流 | 13375307715",
+    "notes": "2024年历史通讯录，联系人、号码和营业状态尚未实时核实；园区名为原图地址分组，未补街道门牌。 途经地址按原图经营方向整理，不代表司机、车辆、班次或有序经停路线。 部分途经地文字待核对，详见needs-review.json和原图。",
+    "aliases": [],
+    "sourceEvidence": [
+      {
+        "sourceUrl": "https://mp.weixin.qq.com/s/TfRRFSUQVeuVIyqB--hPtw",
+        "sourceDate": "2024-05-10",
+        "sourceImage": "docs/sources/heze-directory/article-1-image-04.jpg",
+        "sourceLocation": "第16行",
+        "sourceSnippet": "壹元物流 | 13455458423 | 途经地址OCR：鄄城、郑营、富春"
+      },
+      {
+        "sourceUrl": "https://mp.weixin.qq.com/s/WogJ-3HNkJ9Ku3oeFUxb7w",
+        "sourceDate": "2024-04-17",
+        "sourceImage": "docs/sources/heze-directory/article-2-image-01.jpg",
+        "sourceLocation": "第11行第9格",
+        "sourceSnippet": "壹元物流 | 13375307715"
+      }
+    ],
+    "verificationStatus": "phone_conflict",
+    "destinationReviewRequired": true
+  },
+  {
+    "name": "武汉专线",
+    "address": "康庄物流中心北区",
+    "phones": [
+      "15653039988",
+      "15506559601"
+    ],
+    "destinations": [],
+    "sourceUrl": "https://mp.weixin.qq.com/s/WogJ-3HNkJ9Ku3oeFUxb7w",
+    "sourceDate": "2024-04-17",
+    "sourceImage": "docs/sources/heze-directory/article-2-image-01.jpg",
+    "sourceLocation": "第16行第4格",
+    "sourceSnippet": "武汉专线 | 15653039988",
+    "ocrConfidence": {
+      "name": 0.9994779080152512,
+      "phone": 0.9926630258560181
+    },
+    "sourceNote": "article-2-image-01.jpg 第16行第4格：武汉专线 | 15653039988；article-2-image-01.jpg 第17行第3格：武汉专线 | 15506559601",
+    "notes": "2024年历史通讯录，联系人、号码和营业状态尚未实时核实；园区名为原图地址分组，未补街道门牌。",
+    "aliases": [],
+    "sourceEvidence": [
+      {
+        "sourceUrl": "https://mp.weixin.qq.com/s/WogJ-3HNkJ9Ku3oeFUxb7w",
+        "sourceDate": "2024-04-17",
+        "sourceImage": "docs/sources/heze-directory/article-2-image-01.jpg",
+        "sourceLocation": "第16行第4格",
+        "sourceSnippet": "武汉专线 | 15653039988"
+      },
+      {
+        "sourceUrl": "https://mp.weixin.qq.com/s/WogJ-3HNkJ9Ku3oeFUxb7w",
+        "sourceDate": "2024-04-17",
+        "sourceImage": "docs/sources/heze-directory/article-2-image-01.jpg",
+        "sourceLocation": "第17行第3格",
+        "sourceSnippet": "武汉专线 | 15506559601"
+      }
+    ],
+    "verificationStatus": "phone_conflict",
+    "destinationReviewRequired": false
+  },
+  {
+    "name": "沿黄物流",
+    "address": "康庄物流中心北区",
+    "phones": [
+      "18854078788",
+      "18769014088"
+    ],
+    "destinations": [
+      "何楼",
+      "金堤",
+      "张湾",
+      "申楼",
+      "青岗集",
+      "钟口",
+      "普连集",
+      "马楼",
+      "古营集",
+      "秦庄",
+      "九女",
+      "智楼",
+      "康集",
+      "天宫",
+      "金庄",
+      "苏集",
+      "侯集",
+      "安仁集"
+    ],
+    "sourceUrl": "https://mp.weixin.qq.com/s/TfRRFSUQVeuVIyqB--hPtw",
+    "sourceDate": "2024-05-10",
+    "sourceImage": "docs/sources/heze-directory/article-1-image-04.jpg",
+    "sourceLocation": "第20行",
+    "sourceSnippet": "沿黄物流 | 18854078788 | 途经地址OCR：何楼、金堤、张湾、申楼、青岗集、钟口、普连集、马楼、古营集、秦庄、九女、智楼、康集、天宫、金庄、苏集、侯集、安仁集",
+    "ocrConfidence": {
+      "name": 0.9994140416383743,
+      "phone": 0.9990231665697965
+    },
+    "sourceNote": "article-1-image-04.jpg 第20行：沿黄物流 | 18854078788；article-2-image-01.jpg 第12行第2格：沿黄物流 | 18769014088",
+    "notes": "2024年历史通讯录，联系人、号码和营业状态尚未实时核实；园区名为原图地址分组，未补街道门牌。 途经地址按原图经营方向整理，不代表司机、车辆、班次或有序经停路线。",
+    "aliases": [],
+    "sourceEvidence": [
+      {
+        "sourceUrl": "https://mp.weixin.qq.com/s/TfRRFSUQVeuVIyqB--hPtw",
+        "sourceDate": "2024-05-10",
+        "sourceImage": "docs/sources/heze-directory/article-1-image-04.jpg",
+        "sourceLocation": "第20行",
+        "sourceSnippet": "沿黄物流 | 18854078788 | 途经地址OCR：何楼、金堤、张湾、申楼、青岗集、钟口、普连集、马楼、古营集、秦庄、九女、智楼、康集、天宫、金庄、苏集、侯集、安仁集"
+      },
+      {
+        "sourceUrl": "https://mp.weixin.qq.com/s/WogJ-3HNkJ9Ku3oeFUxb7w",
+        "sourceDate": "2024-04-17",
+        "sourceImage": "docs/sources/heze-directory/article-2-image-01.jpg",
+        "sourceLocation": "第12行第2格",
+        "sourceSnippet": "沿黄物流 | 18769014088"
+      }
+    ],
+    "verificationStatus": "phone_conflict",
+    "destinationReviewRequired": false
+  },
+  {
+    "name": "天天物流",
+    "address": "李庄停车场",
+    "phones": [
+      "18678595311",
+      "18678585311"
+    ],
+    "destinations": [
+      "辛集",
+      "皇镇",
+      "沙土",
+      "观集",
+      "李集",
+      "双庙",
+      "董官屯",
+      "大义",
+      "万丰",
+      "章缝",
+      "营里",
+      "昌邑",
+      "大谢集"
+    ],
+    "sourceUrl": "https://mp.weixin.qq.com/s/TfRRFSUQVeuVIyqB--hPtw",
+    "sourceDate": "2024-05-10",
+    "sourceImage": "docs/sources/heze-directory/article-1-image-02.jpg",
+    "sourceLocation": "第24行",
+    "sourceSnippet": "天天物流 | 18678595311 | 途经地址OCR：辛集、皇镇、沙土、观集、李集、双庙、龙、董官屯、大义、万丰、章缝、营里、昌邑、大谢集",
+    "ocrConfidence": {
+      "name": 0.9998730421066284,
+      "phone": 0.9991311214186929
+    },
+    "sourceNote": "article-1-image-02.jpg 第24行：天天物流 | 18678595311；article-2-image-01.jpg 第21行第4格：天天物流 | 18678585311",
+    "notes": "2024年历史通讯录，联系人、号码和营业状态尚未实时核实；园区名为原图地址分组，未补街道门牌。 途经地址按原图经营方向整理，不代表司机、车辆、班次或有序经停路线。 部分途经地文字待核对，详见needs-review.json和原图。",
+    "aliases": [],
+    "sourceEvidence": [
+      {
+        "sourceUrl": "https://mp.weixin.qq.com/s/TfRRFSUQVeuVIyqB--hPtw",
+        "sourceDate": "2024-05-10",
+        "sourceImage": "docs/sources/heze-directory/article-1-image-02.jpg",
+        "sourceLocation": "第24行",
+        "sourceSnippet": "天天物流 | 18678595311 | 途经地址OCR：辛集、皇镇、沙土、观集、李集、双庙、龙、董官屯、大义、万丰、章缝、营里、昌邑、大谢集"
+      },
+      {
+        "sourceUrl": "https://mp.weixin.qq.com/s/WogJ-3HNkJ9Ku3oeFUxb7w",
+        "sourceDate": "2024-04-17",
+        "sourceImage": "docs/sources/heze-directory/article-2-image-01.jpg",
+        "sourceLocation": "第21行第4格",
+        "sourceSnippet": "天天物流 | 18678585311"
+      }
+    ],
+    "verificationStatus": "phone_conflict",
+    "destinationReviewRequired": true
+  },
+  {
+    "name": "强盛物流",
+    "address": "李庄停车场",
+    "phones": [
+      "18505401796",
+      "18300573789"
+    ],
+    "destinations": [
+      "曹县",
+      "天润城",
+      "闫店楼",
+      "梁堤头",
+      "夏庄",
+      "朱洪庙",
+      "邵庄",
+      "郑庄"
+    ],
+    "sourceUrl": "https://mp.weixin.qq.com/s/TfRRFSUQVeuVIyqB--hPtw",
+    "sourceDate": "2024-05-10",
+    "sourceImage": "docs/sources/heze-directory/article-1-image-02.jpg",
+    "sourceLocation": "第21行",
+    "sourceSnippet": "强盛物流 | 18505401796 | 途经地址OCR：曹县、天润城、闫店楼、梁堤头、夏庄、朱洪庙、邵庄、郑庄",
+    "ocrConfidence": {
+      "name": 0.9999921023845673,
+      "phone": 0.9988879507238214
+    },
+    "sourceNote": "article-1-image-02.jpg 第21行：强盛物流 | 18505401796；article-2-image-01.jpg 第24行第10格：强盛物流 | 18300573789",
+    "notes": "2024年历史通讯录，联系人、号码和营业状态尚未实时核实；园区名为原图地址分组，未补街道门牌。 途经地址按原图经营方向整理，不代表司机、车辆、班次或有序经停路线。",
+    "aliases": [],
+    "sourceEvidence": [
+      {
+        "sourceUrl": "https://mp.weixin.qq.com/s/TfRRFSUQVeuVIyqB--hPtw",
+        "sourceDate": "2024-05-10",
+        "sourceImage": "docs/sources/heze-directory/article-1-image-02.jpg",
+        "sourceLocation": "第21行",
+        "sourceSnippet": "强盛物流 | 18505401796 | 途经地址OCR：曹县、天润城、闫店楼、梁堤头、夏庄、朱洪庙、邵庄、郑庄"
+      },
+      {
+        "sourceUrl": "https://mp.weixin.qq.com/s/WogJ-3HNkJ9Ku3oeFUxb7w",
+        "sourceDate": "2024-04-17",
+        "sourceImage": "docs/sources/heze-directory/article-2-image-01.jpg",
+        "sourceLocation": "第24行第10格",
+        "sourceSnippet": "强盛物流 | 18300573789"
+      }
+    ],
+    "verificationStatus": "phone_conflict",
+    "destinationReviewRequired": false
+  },
+  {
+    "name": "速派物流",
+    "address": "李庄停车场",
+    "phones": [
+      "13625304996",
+      "18753019992"
+    ],
+    "destinations": [
+      "都司",
+      "胡集",
+      "黄安",
+      "唐庙",
+      "南赵楼",
+      "郭屯",
+      "随官屯",
+      "黄堆集（黄泥岗）",
+      "张营",
+      "杨庄集",
+      "郓城"
+    ],
+    "sourceUrl": "https://mp.weixin.qq.com/s/TfRRFSUQVeuVIyqB--hPtw",
+    "sourceDate": "2024-05-10",
+    "sourceImage": "docs/sources/heze-directory/article-1-image-02.jpg",
+    "sourceLocation": "第48行",
+    "sourceSnippet": "速派物流 | 13625304996 | 途经地址OCR：都司、胡集、黄安、唐庙、南赵楼、郭屯、随官屯、黄堆集（黄泥岗）、张营、杨庄集、郓城",
+    "ocrConfidence": {
+      "name": 0.9999408721923828,
+      "phone": 0.9984165375882929
+    },
+    "sourceNote": "article-1-image-02.jpg 第48行：速派物流 | 13625304996；article-2-image-01.jpg 第26行第6格：速派物流 | 18753019992",
+    "notes": "2024年历史通讯录，联系人、号码和营业状态尚未实时核实；园区名为原图地址分组，未补街道门牌。 途经地址按原图经营方向整理，不代表司机、车辆、班次或有序经停路线。 部分途经地文字待核对，详见needs-review.json和原图。",
+    "aliases": [],
+    "sourceEvidence": [
+      {
+        "sourceUrl": "https://mp.weixin.qq.com/s/TfRRFSUQVeuVIyqB--hPtw",
+        "sourceDate": "2024-05-10",
+        "sourceImage": "docs/sources/heze-directory/article-1-image-02.jpg",
+        "sourceLocation": "第48行",
+        "sourceSnippet": "速派物流 | 13625304996 | 途经地址OCR：都司、胡集、黄安、唐庙、南赵楼、郭屯、随官屯、黄堆集（黄泥岗）、张营、杨庄集、郓城"
+      },
+      {
+        "sourceUrl": "https://mp.weixin.qq.com/s/WogJ-3HNkJ9Ku3oeFUxb7w",
+        "sourceDate": "2024-04-17",
+        "sourceImage": "docs/sources/heze-directory/article-2-image-01.jpg",
+        "sourceLocation": "第26行第6格",
+        "sourceSnippet": "速派物流 | 18753019992"
+      }
+    ],
+    "verificationStatus": "phone_conflict",
+    "destinationReviewRequired": true
+  }
+]

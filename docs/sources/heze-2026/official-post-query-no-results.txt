@@ -1,0 +1,118 @@
+- generic
+  - banner
+    - list
+      - listitem [level=1, ref=e6] clickable [cursor:pointer]
+        - link "返回首页" [ref=e23]
+      - listitem [level=1, ref=e7] clickable [cursor:pointer]
+        - StaticText "请登录"
+        - StaticText " "
+        - StaticText "快速注册"
+        - StaticText " "
+        - strong
+    - list
+      - listitem [level=1]
+      - listitem [level=1]
+        - link "个人中心" [ref=e24]
+      - listitem [level=1]
+        - link "我的订单" [ref=e25]
+      - listitem [level=1]
+        - link "购物车" [ref=e26]
+      - listitem [level=1]
+        - StaticText "帮助中心"
+      - listitem [level=1]
+        - StaticText "大客户中心"
+      - listitem [level=1]
+        - link "站内信" [ref=e27]
+      - listitem [level=1]
+        - StaticText "手机版"
+  - generic
+    - link [ref=e1]
+      - image
+    - heading "寄递" [level=2, ref=e2] clickable [cursor:pointer]
+  - generic
+    - generic
+      - paragraph
+        - StaticText "服务与支持"
+        - LineBreak "\n"
+        - StaticText "SERVICE SUPPORT"
+      - menubar
+        - menuitem "网点自寄" [ref=e31]
+        - menuitem "包裹预约 " [expanded=true, ref=e28]
+          - generic [ref=e32] clickable [cursor:pointer]
+            - StaticText "包裹预约"
+            - StaticText ""
+          - menu
+            - list
+              - menuitem "校园包裹预约" [ref=e39]
+              - menuitem "军营包裹预约" [ref=e40]
+        - menuitem "预约查询" [ref=e33]
+        - menuitem "邮件查询" [ref=e34]
+        - menuitem "网点查询" [ref=e35]
+        - menuitem "邮编查询" [ref=e36]
+        - menuitem "邮件资费" [ref=e37]
+        - menuitem "寄递标准 " [expanded=true, ref=e29]
+          - generic [ref=e38] clickable [cursor:pointer]
+            - StaticText "寄递标准"
+            - StaticText ""
+          - menu
+            - list
+              - menuitem "禁限寄查询" [ref=e41]
+              - menuitem "邮寄规格查询" [ref=e42]
+              - menuitem "隐私条款" [ref=e43]
+    - list
+      - listitem [level=1]
+        - StaticText "网点查询"
+    - generic
+      - StaticText "山东省 / 菏泽市 / 牡丹区"
+      - textbox "输入关键词，如小区名、路名" [ref=e30]: 邮政
+        - StaticText "邮政"
+      - button "查询" [ref=e8]
+    - paragraph
+      - StaticText "网点信息仅供参考，如需办理业务，请您提前电话确认网点营业时间及业务办理范围。中国邮政邀您一起减少一次性塑料制品使用，参与纸箱回收复用，共建美好绿色生活。"
+  - generic
+    - link [ref=e3]
+    - link [ref=e4]
+    - generic [ref=e5] clickable [cursor:pointer]
+  - contentinfo
+    - list
+      - listitem [level=1]
+        - StaticText "品质保证"
+        - StaticText "邮政优选"
+      - listitem [level=1]
+        - StaticText "特色服务"
+        - StaticText "不一样的感受"
+      - listitem [level=1]
+        - StaticText "集团文化"
+        - StaticText "正品权威"
+      - listitem [level=1]
+        - StaticText "覆盖全乡"
+        - StaticText "安全送达"
+    - generic
+      - link "客服电话" [ref=e9]
+      - StaticText " |"
+      - link "配送方式" [ref=e10]
+      - StaticText " |"
+      - link "支付方式" [ref=e11]
+      - StaticText " |"
+      - link "新手入门" [ref=e12]
+      - StaticText " |"
+      - link "绿色包装" [ref=e13]
+      - StaticText " |"
+      - link "国家相关法律法规" [ref=e14]
+    - paragraph
+      - StaticText "友情链接： "
+      - link "中国邮政集团官网" [ref=e15]
+      - StaticText "| "
+      - link "中国邮政储蓄银行" [ref=e16]
+      - StaticText "| "
+      - link "EMS" [ref=e17]
+      - StaticText "| "
+      - link "中国邮政广告网" [ref=e18]
+    - paragraph
+      - link "出版物经营许可证" [ref=e19]
+      - StaticText "| "
+      - link "营业执照" [ref=e20]
+      - link [ref=e21]
+    - paragraph
+      - StaticText "Copyright 2003-2016 中国邮政版权所有 "
+      - link "备案/许可证编号为：京ICP备11025334号" [ref=e22]
