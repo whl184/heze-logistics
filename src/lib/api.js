@@ -1,4 +1,5 @@
 import { reactive } from 'vue';
+import { githubPagesDemoApi } from './github-pages-demo.js';
 
 const storageKey = 'heze-session-v1';
 uni.removeStorageSync('heze-shipping-draft');
@@ -12,6 +13,7 @@ export const session = reactive({
 const base =
   import.meta.env.VITE_API_BASE_URL ||
   (typeof window !== 'undefined' ? '/api' : 'http://127.0.0.1:3001/api');
+const githubPagesDemo = import.meta.env.VITE_GITHUB_PAGES === 'true';
 export function resolveAssetUrl(value) {
   const path = typeof value === 'string' ? value.trim() : '';
   if (/^https?:\/\//i.test(path)) return path;
@@ -26,6 +28,9 @@ export function assignSession(token, user) {
   uni.setStorageSync(storageKey, { token, user });
 }
 export function api(path, options = {}) {
+  if (githubPagesDemo) {
+    return Promise.resolve().then(() => githubPagesDemoApi(path, options));
+  }
   const requestToken = session.token;
   return new Promise((resolve, reject) => {
     uni.request({

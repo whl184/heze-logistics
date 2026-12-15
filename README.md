@@ -55,6 +55,8 @@ npm run build
 
 ## 导入微信开发者工具
 
+网页演示地址：[GitHub Pages 预览](https://whl184.github.io/heze-logistics/)。该预览包含首页、线路列表、站点坐标和车辆地图演示数据。真实账号、下单、后台操作和车辆定位上报仍需部署 Node 后端。
+
 1. 在 `src/manifest.json` 的 `mp-weixin.appid` 核对微信小程序 AppID。项目已配置原「压了么」账号的 AppID。
 2. 配置后端 `WECHAT_APP_ID`、`WECHAT_APP_SECRET`。AppSecret 只存于服务端，不能写入小程序源码或 `VITE_` 变量。
 3. 构建正式包时设置 `VITE_API_BASE_URL=https://你的正式域名/api`，执行 `npm run build:wechat-release`。
